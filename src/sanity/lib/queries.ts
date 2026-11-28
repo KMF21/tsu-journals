@@ -37,9 +37,9 @@ export const HOME_QUERY = defineQuery(`{
     "issues": count(*[_type == "issue"]),
     "articles": count(*[_type == "article"])
   },
-  "journals": *[_type == "journal" && status != "archived"] | order(title asc) [0...12]{
+  "journals": *[_type == "journal" && status != "archived" && defined(slug.current)] | order(title asc) [0...12]{
     _id,
-    title,
+    "title": coalesce(title, "Untitled journal"),
     shortTitle,
     "slug": slug.current,
     department,
@@ -48,20 +48,20 @@ export const HOME_QUERY = defineQuery(`{
     "issueCount": count(*[_type == "issue" && references(^._id)]),
     "articleCount": count(*[_type == "article" && references(^._id)])
   },
-  "latestArticles": *[_type == "article" && defined(slug.current)] | order(publishedDate desc) [0...6]{
+  "latestArticles": *[_type == "article" && defined(slug.current) && defined(journal->slug.current)] | order(publishedDate desc) [0...6]{
     _id,
-    title,
+    "title": coalesce(title, "Untitled article"),
     "slug": slug.current,
     articleType,
     abstract,
     publishedDate,
-    "authors": authors[].name,
-    "journal": journal->{ title, shortTitle, "slug": slug.current, "accent": accentColor.hex },
+    "authors": authors[defined(name)].name,
+    "journal": journal->{ "title": coalesce(title, ""), shortTitle, "slug": slug.current, "accent": accentColor.hex },
     "issue": issue->{ volume, issueNumber, year }
   },
-  "callsForPapers": *[_type == "journal" && callForPapers.isActive == true] | order(callForPapers.deadline asc) [0...3]{
+  "callsForPapers": *[_type == "journal" && callForPapers.isActive == true && defined(slug.current)] | order(callForPapers.deadline asc) [0...3]{
     _id,
-    title,
+    "title": coalesce(title, "Untitled journal"),
     shortTitle,
     "slug": slug.current,
     "accent": accentColor.hex,
@@ -71,7 +71,7 @@ export const HOME_QUERY = defineQuery(`{
 }`);
 
 export const FOOTER_JOURNALS_QUERY = defineQuery(`
-  *[_type == "journal" && status != "archived"] | order(title asc) [0...6]{
-    _id, title, shortTitle, "slug": slug.current
+  *[_type == "journal" && status != "archived" && defined(slug.current)] | order(title asc) [0...6]{
+    _id, "title": coalesce(title, "Untitled journal"), shortTitle, "slug": slug.current
   }
 `);

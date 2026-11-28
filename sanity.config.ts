@@ -12,6 +12,7 @@ import { structureTool } from "sanity/structure";
 import { apiVersion, dataset, projectId } from "./src/sanity/env";
 import { schemaTypes, singletonTypes } from "./src/sanity/schemaTypes";
 import { structure } from "./src/sanity/structure";
+import { journalScopedTemplates } from "./src/sanity/templates";
 
 export default defineConfig({
   name: "tsu-journals",
@@ -22,7 +23,10 @@ export default defineConfig({
   schema: {
     types: schemaTypes,
     // Singletons cannot be created from the "Create new" menu.
-    templates: (templates) => templates.filter(({ schemaType }) => !singletonTypes.has(schemaType)),
+    templates: (templates) => [
+      ...templates.filter(({ schemaType }) => !singletonTypes.has(schemaType)),
+      ...journalScopedTemplates,
+    ],
   },
   document: {
     // Singletons cannot be duplicated or deleted.

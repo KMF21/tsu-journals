@@ -7,8 +7,9 @@ export function formatDate(value?: string | null) {
 }
 
 /** "A. Bello, C. Danjuma & 2 others" */
-export function formatAuthors(names?: string[] | null, max = 2) {
-  if (!names?.length) return "";
+export function formatAuthors(input?: (string | null)[] | null, max = 2) {
+  const names = (input ?? []).filter((n): n is string => Boolean(n));
+  if (!names.length) return "";
   if (names.length <= max) return names.join(" & ");
   const rest = names.length - max;
   return `${names.slice(0, max).join(", ")} & ${rest} other${rest > 1 ? "s" : ""}`;

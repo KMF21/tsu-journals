@@ -55,7 +55,7 @@ export const NAV_LINKS = [
 ] as const;
 
 export function resolveSettings(settings: SiteSettings | null) {
-  const s = settings ?? {};
+  const s: Partial<SiteSettings> = settings ?? {};
   return {
     platformName: s.platformName || DEFAULTS.platformName,
     tagline: s.tagline || DEFAULTS.tagline,
@@ -77,7 +77,12 @@ export function resolveSettings(settings: SiteSettings | null) {
         href: s.hero?.secondaryCta?.href || DEFAULTS.hero.secondaryCta.href,
       },
     },
-    whyPublish: s.whyPublish?.length ? s.whyPublish : DEFAULTS.whyPublish,
+    whyPublish: (s.whyPublish?.length ? s.whyPublish : DEFAULTS.whyPublish) as ReadonlyArray<{
+      _key: string;
+      icon: string | null;
+      title: string | null;
+      text: string | null;
+    }>,
     contact: {
       email: s.contact?.email || DEFAULTS.contact.email,
       phone: s.contact?.phone || DEFAULTS.contact.phone,
