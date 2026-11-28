@@ -22,9 +22,15 @@
   /* Journal theming (defaults to the platform primary) */
   --journal-accent: var(--primary);
   --journal-accent-fg: #ffffff;
-  --journal-accent-tint: color-mix(in srgb, var(--journal-accent) 10%, white);
+}
+
+/* Derived accent shades. Declared again on .journal-theme so they are
+   recomputed wherever a journal overrides --journal-accent. */
+:root,
+.journal-theme {
+  --journal-accent-tint: color-mix(in srgb, var(--journal-accent) 9%, white);
   --journal-accent-soft: color-mix(in srgb, var(--journal-accent) 20%, white);
-  --journal-accent-strong: color-mix(in srgb, var(--journal-accent) 85%, black);
+  --journal-accent-strong: color-mix(in srgb, var(--journal-accent) 80%, black);
 }
 
 @theme inline {

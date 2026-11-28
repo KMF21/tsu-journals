@@ -738,12 +738,410 @@ export type FOOTER_JOURNALS_QUERY_RESULT = Array<{
   slug: string;
 }>;
 
+// Source: src/sanity/lib/queries.ts
+// Variable: JOURNAL_SLUGS_QUERY
+// Query: *[_type == "journal" && defined(slug.current)]{ "journal": slug.current }
+export type JOURNAL_SLUGS_QUERY_RESULT = Array<{
+  journal: string;
+}>;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: JOURNAL_CHROME_QUERY
+// Query: *[_type == "journal" && slug.current == $journal][0]{    _id,    "title": coalesce(title, "Untitled journal"),    shortTitle,    "slug": slug.current,    tagline,    description,    department,    faculty,    "accent": accentColor.hex,    logo{ asset, hotspot, crop, alt },    coverImage{ asset, hotspot, crop, alt },    issnPrint,    issnOnline,    publicationFrequency,    language,    publisher,    license,    submissionEmail,    contactEmail,    status,    "hasCallForPapers": callForPapers.isActive == true,    seo{ metaTitle, metaDescription, ogImage{ asset, hotspot, crop, alt } }  }
+export type JOURNAL_CHROME_QUERY_RESULT = {
+  _id: string;
+  title: string | "Untitled journal";
+  shortTitle: string | null;
+  slug: string | null;
+  tagline: string | null;
+  description: string | null;
+  department: string | null;
+  faculty: string | null;
+  accent: string | null;
+  logo: {
+    asset: SanityImageAssetReference | null;
+    hotspot: SanityImageHotspot | null;
+    crop: SanityImageCrop | null;
+    alt: null;
+  } | null;
+  coverImage: {
+    asset: SanityImageAssetReference | null;
+    hotspot: SanityImageHotspot | null;
+    crop: SanityImageCrop | null;
+    alt: null;
+  } | null;
+  issnPrint: string | null;
+  issnOnline: string | null;
+  publicationFrequency:
+    | "Annual"
+    | "Biannual"
+    | "Bimonthly"
+    | "Continuous"
+    | "Monthly"
+    | "Quarterly"
+    | null;
+  language: string | null;
+  publisher: string | null;
+  license:
+    "CC-BY-4.0" | "CC-BY-NC-4.0" | "CC-BY-NC-ND-4.0" | "CC-BY-SA-4.0" | null;
+  submissionEmail: string | null;
+  contactEmail: string | null;
+  status: "active" | "archived" | "paused" | null;
+  hasCallForPapers: boolean | false;
+  seo: {
+    metaTitle: string | null;
+    metaDescription: string | null;
+    ogImage: {
+      asset: SanityImageAssetReference | null;
+      hotspot: SanityImageHotspot | null;
+      crop: SanityImageCrop | null;
+      alt: null;
+    } | null;
+  } | null;
+} | null;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: JOURNAL_HOME_QUERY
+// Query: *[_type == "journal" && slug.current == $journal][0]{    _id,    bannerImage{ asset, hotspot, crop, alt },    "editorInChief": editorialBoard[role == "Editor-in-Chief"][0]{ honorific, name, affiliation, photo{ asset, hotspot, crop, alt } },    callForPapers{ isActive, title, deadline },    "currentIssue": *[_type == "issue" && journal._ref == ^._id && defined(slug.current)] | order(publishedAt desc, volume desc, issueNumber desc)[0]{        _id,  "slug": slug.current,  volume,  issueNumber,  year,  period,  isSpecialIssue,  title,  publishedAt,  coverImage{ asset, hotspot, crop, alt },  "articleCount": count(*[_type == "article" && issue._ref == ^._id]),      "articles": *[_type == "article" && issue._ref == ^._id && defined(slug.current)] | order(firstPage asc, publishedDate asc){   _id,  "title": coalesce(title, "Untitled article"),  "slug": slug.current,  articleType,  abstract,  firstPage,  lastPage,  publishedDate,  doi,  "authors": authors[defined(name)]{ name, affiliation, isCorresponding },  "pdfUrl": pdf.asset->url }    },    "recentIssues": *[_type == "issue" && journal._ref == ^._id && defined(slug.current)] | order(publishedAt desc, volume desc, issueNumber desc)[1...5]{   _id,  "slug": slug.current,  volume,  issueNumber,  year,  period,  isSpecialIssue,  title,  publishedAt,  coverImage{ asset, hotspot, crop, alt },  "articleCount": count(*[_type == "article" && issue._ref == ^._id]) }  }
+export type JOURNAL_HOME_QUERY_RESULT = {
+  _id: string;
+  bannerImage: {
+    asset: SanityImageAssetReference | null;
+    hotspot: SanityImageHotspot | null;
+    crop: SanityImageCrop | null;
+    alt: null;
+  } | null;
+  editorInChief: {
+    honorific:
+      "Barr." | "Dr." | "Engr." | "Mr." | "Mrs." | "Ms." | "Prof." | null;
+    name: string | null;
+    affiliation: string | null;
+    photo: {
+      asset: SanityImageAssetReference | null;
+      hotspot: SanityImageHotspot | null;
+      crop: SanityImageCrop | null;
+      alt: null;
+    } | null;
+  } | null;
+  callForPapers: {
+    isActive: boolean | null;
+    title: string | null;
+    deadline: string | null;
+  } | null;
+  currentIssue: {
+    _id: string;
+    slug: string;
+    volume: number | null;
+    issueNumber: number | null;
+    year: number | null;
+    period: string | null;
+    isSpecialIssue: boolean | null;
+    title: string | null;
+    publishedAt: string | null;
+    coverImage: {
+      asset: SanityImageAssetReference | null;
+      hotspot: SanityImageHotspot | null;
+      crop: SanityImageCrop | null;
+      alt: null;
+    } | null;
+    articleCount: number;
+    articles: Array<{
+      _id: string;
+      title: string | "Untitled article";
+      slug: string;
+      articleType:
+        | "Book Review"
+        | "Case Study"
+        | "Editorial"
+        | "Research Article"
+        | "Review Article"
+        | "Short Communication"
+        | null;
+      abstract: string | null;
+      firstPage: number | null;
+      lastPage: number | null;
+      publishedDate: string | null;
+      doi: string | null;
+      authors: Array<{
+        name: string | null;
+        affiliation: string | null;
+        isCorresponding: boolean | null;
+      }> | null;
+      pdfUrl: string | null;
+    }>;
+  } | null;
+  recentIssues: Array<{
+    _id: string;
+    slug: string;
+    volume: number | null;
+    issueNumber: number | null;
+    year: number | null;
+    period: string | null;
+    isSpecialIssue: boolean | null;
+    title: string | null;
+    publishedAt: string | null;
+    coverImage: {
+      asset: SanityImageAssetReference | null;
+      hotspot: SanityImageHotspot | null;
+      crop: SanityImageCrop | null;
+      alt: null;
+    } | null;
+    articleCount: number;
+  }>;
+} | null;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: JOURNAL_CONTENT_QUERY
+// Query: *[_type == "journal" && slug.current == $journal][0]{    _id,    startYear,    aimsAndScope,    authorGuidelines,    "templateUrl": manuscriptTemplate.asset->url,    "templateName": manuscriptTemplate.asset->originalFilename,    peerReviewPolicy,    ethicsPolicy,    plagiarismPolicy,    openAccessStatement,    copyrightPolicy,    archivingPolicy,    publicationFees,    indexing[]{ _key, name, url, logo{ asset, hotspot, crop, alt } },    callForPapers{ isActive, title, deadline, body },    editorialBoard[defined(name)]{      _key, honorific, name, role, affiliation, country, orcid, bio,      "email": select(showEmail == true => email, null),      photo{ asset, hotspot, crop, alt }    },    phone,    address  }
+export type JOURNAL_CONTENT_QUERY_RESULT = {
+  _id: string;
+  startYear: number | null;
+  aimsAndScope: RichText | null;
+  authorGuidelines: RichText | null;
+  templateUrl: string | null;
+  templateName: string | null;
+  peerReviewPolicy: RichText | null;
+  ethicsPolicy: RichText | null;
+  plagiarismPolicy: RichText | null;
+  openAccessStatement: RichText | null;
+  copyrightPolicy: RichText | null;
+  archivingPolicy: RichText | null;
+  publicationFees: RichText | null;
+  indexing: Array<{
+    _key: string;
+    name: string | null;
+    url: string | null;
+    logo: {
+      asset: SanityImageAssetReference | null;
+      hotspot: SanityImageHotspot | null;
+      crop: SanityImageCrop | null;
+      alt: null;
+    } | null;
+  }> | null;
+  callForPapers: {
+    isActive: boolean | null;
+    title: string | null;
+    deadline: string | null;
+    body: RichText | null;
+  } | null;
+  editorialBoard: Array<{
+    _key: string;
+    honorific:
+      "Barr." | "Dr." | "Engr." | "Mr." | "Mrs." | "Ms." | "Prof." | null;
+    name: string | null;
+    role:
+      | "Advisory Board Member"
+      | "Associate Editor"
+      | "Editor-in-Chief"
+      | "Editorial Assistant"
+      | "Editorial Board Member"
+      | "Managing Editor"
+      | "Section Editor"
+      | null;
+    affiliation: string | null;
+    country: string | null;
+    orcid: string | null;
+    bio: string | null;
+    email: string | null;
+    photo: {
+      asset: SanityImageAssetReference | null;
+      hotspot: SanityImageHotspot | null;
+      crop: SanityImageCrop | null;
+      alt: null;
+    } | null;
+  }> | null;
+  phone: string | null;
+  address: string | null;
+} | null;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: JOURNAL_ARCHIVE_QUERY
+// Query: *[_type == "issue" && journal->slug.current == $journal && defined(slug.current)]    | order(year desc, volume desc, issueNumber desc){   _id,  "slug": slug.current,  volume,  issueNumber,  year,  period,  isSpecialIssue,  title,  publishedAt,  coverImage{ asset, hotspot, crop, alt },  "articleCount": count(*[_type == "article" && issue._ref == ^._id]) }
+export type JOURNAL_ARCHIVE_QUERY_RESULT = Array<{
+  _id: string;
+  slug: string;
+  volume: number | null;
+  issueNumber: number | null;
+  year: number | null;
+  period: string | null;
+  isSpecialIssue: boolean | null;
+  title: string | null;
+  publishedAt: string | null;
+  coverImage: {
+    asset: SanityImageAssetReference | null;
+    hotspot: SanityImageHotspot | null;
+    crop: SanityImageCrop | null;
+    alt: null;
+  } | null;
+  articleCount: number;
+}>;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: ISSUE_PARAMS_QUERY
+// Query: *[_type == "issue" && defined(slug.current) && defined(journal->slug.current)]{    "journal": journal->slug.current,    "issue": slug.current  }
+export type ISSUE_PARAMS_QUERY_RESULT = Array<{
+  journal: string | null;
+  issue: string;
+}>;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: ISSUE_QUERY
+// Query: *[_type == "issue" && journal->slug.current == $journal && slug.current == $issue][0]{      _id,  "slug": slug.current,  volume,  issueNumber,  year,  period,  isSpecialIssue,  title,  publishedAt,  coverImage{ asset, hotspot, crop, alt },  "articleCount": count(*[_type == "article" && issue._ref == ^._id]),    editorialNote,    "articles": *[_type == "article" && issue._ref == ^._id && defined(slug.current)] | order(firstPage asc, publishedDate asc){   _id,  "title": coalesce(title, "Untitled article"),  "slug": slug.current,  articleType,  abstract,  firstPage,  lastPage,  publishedDate,  doi,  "authors": authors[defined(name)]{ name, affiliation, isCorresponding },  "pdfUrl": pdf.asset->url }  }
+export type ISSUE_QUERY_RESULT = {
+  _id: string;
+  slug: string | null;
+  volume: number | null;
+  issueNumber: number | null;
+  year: number | null;
+  period: string | null;
+  isSpecialIssue: boolean | null;
+  title: string | null;
+  publishedAt: string | null;
+  coverImage: {
+    asset: SanityImageAssetReference | null;
+    hotspot: SanityImageHotspot | null;
+    crop: SanityImageCrop | null;
+    alt: null;
+  } | null;
+  articleCount: number;
+  editorialNote: RichText | null;
+  articles: Array<{
+    _id: string;
+    title: string | "Untitled article";
+    slug: string;
+    articleType:
+      | "Book Review"
+      | "Case Study"
+      | "Editorial"
+      | "Research Article"
+      | "Review Article"
+      | "Short Communication"
+      | null;
+    abstract: string | null;
+    firstPage: number | null;
+    lastPage: number | null;
+    publishedDate: string | null;
+    doi: string | null;
+    authors: Array<{
+      name: string | null;
+      affiliation: string | null;
+      isCorresponding: boolean | null;
+    }> | null;
+    pdfUrl: string | null;
+  }>;
+} | null;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: JOURNALS_DIRECTORY_QUERY
+// Query: *[_type == "journal" && defined(slug.current)] | order(title asc){    _id,    "title": coalesce(title, "Untitled journal"),    shortTitle,    "slug": slug.current,    description,    department,    publicationFrequency,    issnPrint,    issnOnline,    status,    "accent": accentColor.hex,    coverImage{ asset, hotspot, crop, alt },    logo{ asset, hotspot, crop, alt },    "issueCount": count(*[_type == "issue" && journal._ref == ^._id]),    "articleCount": count(*[_type == "article" && journal._ref == ^._id])  }
+export type JOURNALS_DIRECTORY_QUERY_RESULT = Array<{
+  _id: string;
+  title: string | "Untitled journal";
+  shortTitle: string | null;
+  slug: string;
+  description: string | null;
+  department: string | null;
+  publicationFrequency:
+    | "Annual"
+    | "Biannual"
+    | "Bimonthly"
+    | "Continuous"
+    | "Monthly"
+    | "Quarterly"
+    | null;
+  issnPrint: string | null;
+  issnOnline: string | null;
+  status: "active" | "archived" | "paused" | null;
+  accent: string | null;
+  coverImage: {
+    asset: SanityImageAssetReference | null;
+    hotspot: SanityImageHotspot | null;
+    crop: SanityImageCrop | null;
+    alt: null;
+  } | null;
+  logo: {
+    asset: SanityImageAssetReference | null;
+    hotspot: SanityImageHotspot | null;
+    crop: SanityImageCrop | null;
+    alt: null;
+  } | null;
+  issueCount: number;
+  articleCount: number;
+}>;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: PAGE_QUERY
+// Query: *[_type == "page" && slug.current == $slug][0]{    "title": coalesce(title, ""),    intro,    body,    seo{ metaTitle, metaDescription }  }
+export type PAGE_QUERY_RESULT = {
+  title: string | "";
+  intro: string | null;
+  body: RichText | null;
+  seo: {
+    metaTitle: string | null;
+    metaDescription: string | null;
+  } | null;
+} | null;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: SEARCH_JOURNALS_QUERY
+// Query: *[_type == "journal" && defined(slug.current)] | order(title asc){    "title": coalesce(title, ""), shortTitle, "slug": slug.current  }
+export type SEARCH_JOURNALS_QUERY_RESULT = Array<{
+  title: string | "";
+  shortTitle: string | null;
+  slug: string;
+}>;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: SEARCH_QUERY
+// Query: {  "results": *[    _type == "article" && defined(slug.current) && defined(journal->slug.current)    && ($journal == "" || journal->slug.current == $journal)    && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)  ] | score(boost(title match $terms, 4), boost(keywords[] match $terms, 2), authors[].name match $terms, abstract match $terms)    | order(_score desc, publishedDate desc) [$start...$end]{      _id,      "title": coalesce(title, "Untitled article"),      "slug": slug.current,      articleType,      abstract,      publishedDate,      "authors": authors[defined(name)].name,      "journal": journal->{ "title": coalesce(title, ""), shortTitle, "slug": slug.current, "accent": accentColor.hex },      "issue": issue->{ volume, issueNumber, year }    },  "total": count(*[    _type == "article" && defined(slug.current) && defined(journal->slug.current)    && ($journal == "" || journal->slug.current == $journal)    && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)  ])}
+export type SEARCH_QUERY_RESULT = {
+  results: Array<{
+    _id: string;
+    title: string | "Untitled article";
+    slug: string;
+    articleType:
+      | "Book Review"
+      | "Case Study"
+      | "Editorial"
+      | "Research Article"
+      | "Review Article"
+      | "Short Communication"
+      | null;
+    abstract: string | null;
+    publishedDate: string | null;
+    authors: Array<string | null> | null;
+    journal: {
+      title: string | "";
+      shortTitle: string | null;
+      slug: string | null;
+      accent: string | null;
+    } | null;
+    issue: {
+      volume: number | null;
+      issueNumber: number | null;
+      year: number | null;
+    } | null;
+  }>;
+  total: number;
+};
+
 // Query TypeMap
 declare global {
   interface SanityQueries {
     '\n  *[_type == "siteSettings" && _id == "siteSettings"][0]{\n    platformName,\n    tagline,\n    universityName,\n    universityUrl,\n    universityLogo{ asset, hotspot, crop, alt },\n    announcement,\n    hero{\n      eyebrow,\n      headline,\n      subheadline,\n      image{ asset, hotspot, crop, alt },\n      primaryCta,\n      secondaryCta\n    },\n    whyPublish[]{ _key, icon, title, text },\n    contact,\n    social[]{ _key, platform, url },\n    footerText\n  }\n': SITE_SETTINGS_QUERY_RESULT;
     '{\n  "stats": {\n    "journals": count(*[_type == "journal" && status != "archived"]),\n    "issues": count(*[_type == "issue"]),\n    "articles": count(*[_type == "article"])\n  },\n  "journals": *[_type == "journal" && status != "archived" && defined(slug.current)] | order(title asc) [0...12]{\n    _id,\n    "title": coalesce(title, "Untitled journal"),\n    shortTitle,\n    "slug": slug.current,\n    department,\n    "accent": accentColor.hex,\n    logo{ asset, hotspot, crop, alt },\n    "issueCount": count(*[_type == "issue" && references(^._id)]),\n    "articleCount": count(*[_type == "article" && references(^._id)])\n  },\n  "latestArticles": *[_type == "article" && defined(slug.current) && defined(journal->slug.current)] | order(publishedDate desc) [0...6]{\n    _id,\n    "title": coalesce(title, "Untitled article"),\n    "slug": slug.current,\n    articleType,\n    abstract,\n    publishedDate,\n    "authors": authors[defined(name)].name,\n    "journal": journal->{ "title": coalesce(title, ""), shortTitle, "slug": slug.current, "accent": accentColor.hex },\n    "issue": issue->{ volume, issueNumber, year }\n  },\n  "callsForPapers": *[_type == "journal" && callForPapers.isActive == true && defined(slug.current)] | order(callForPapers.deadline asc) [0...3]{\n    _id,\n    "title": coalesce(title, "Untitled journal"),\n    shortTitle,\n    "slug": slug.current,\n    "accent": accentColor.hex,\n    "cfpTitle": callForPapers.title,\n    "deadline": callForPapers.deadline\n  }\n}': HOME_QUERY_RESULT;
     '\n  *[_type == "journal" && status != "archived" && defined(slug.current)] | order(title asc) [0...6]{\n    _id, "title": coalesce(title, "Untitled journal"), shortTitle, "slug": slug.current\n  }\n': FOOTER_JOURNALS_QUERY_RESULT;
+    '\n  *[_type == "journal" && defined(slug.current)]{ "journal": slug.current }\n': JOURNAL_SLUGS_QUERY_RESULT;
+    '\n  *[_type == "journal" && slug.current == $journal][0]{\n    _id,\n    "title": coalesce(title, "Untitled journal"),\n    shortTitle,\n    "slug": slug.current,\n    tagline,\n    description,\n    department,\n    faculty,\n    "accent": accentColor.hex,\n    logo{ asset, hotspot, crop, alt },\n    coverImage{ asset, hotspot, crop, alt },\n    issnPrint,\n    issnOnline,\n    publicationFrequency,\n    language,\n    publisher,\n    license,\n    submissionEmail,\n    contactEmail,\n    status,\n    "hasCallForPapers": callForPapers.isActive == true,\n    seo{ metaTitle, metaDescription, ogImage{ asset, hotspot, crop, alt } }\n  }\n': JOURNAL_CHROME_QUERY_RESULT;
+    '\n  *[_type == "journal" && slug.current == $journal][0]{\n    _id,\n    bannerImage{ asset, hotspot, crop, alt },\n    "editorInChief": editorialBoard[role == "Editor-in-Chief"][0]{ honorific, name, affiliation, photo{ asset, hotspot, crop, alt } },\n    callForPapers{ isActive, title, deadline },\n    "currentIssue": *[_type == "issue" && journal._ref == ^._id && defined(slug.current)] | order(publishedAt desc, volume desc, issueNumber desc)[0]{\n      \n  _id,\n  "slug": slug.current,\n  volume,\n  issueNumber,\n  year,\n  period,\n  isSpecialIssue,\n  title,\n  publishedAt,\n  coverImage{ asset, hotspot, crop, alt },\n  "articleCount": count(*[_type == "article" && issue._ref == ^._id])\n,\n      "articles": *[_type == "article" && issue._ref == ^._id && defined(slug.current)] | order(firstPage asc, publishedDate asc){ \n  _id,\n  "title": coalesce(title, "Untitled article"),\n  "slug": slug.current,\n  articleType,\n  abstract,\n  firstPage,\n  lastPage,\n  publishedDate,\n  doi,\n  "authors": authors[defined(name)]{ name, affiliation, isCorresponding },\n  "pdfUrl": pdf.asset->url\n }\n    },\n    "recentIssues": *[_type == "issue" && journal._ref == ^._id && defined(slug.current)] | order(publishedAt desc, volume desc, issueNumber desc)[1...5]{ \n  _id,\n  "slug": slug.current,\n  volume,\n  issueNumber,\n  year,\n  period,\n  isSpecialIssue,\n  title,\n  publishedAt,\n  coverImage{ asset, hotspot, crop, alt },\n  "articleCount": count(*[_type == "article" && issue._ref == ^._id])\n }\n  }\n': JOURNAL_HOME_QUERY_RESULT;
+    '\n  *[_type == "journal" && slug.current == $journal][0]{\n    _id,\n    startYear,\n    aimsAndScope,\n    authorGuidelines,\n    "templateUrl": manuscriptTemplate.asset->url,\n    "templateName": manuscriptTemplate.asset->originalFilename,\n    peerReviewPolicy,\n    ethicsPolicy,\n    plagiarismPolicy,\n    openAccessStatement,\n    copyrightPolicy,\n    archivingPolicy,\n    publicationFees,\n    indexing[]{ _key, name, url, logo{ asset, hotspot, crop, alt } },\n    callForPapers{ isActive, title, deadline, body },\n    editorialBoard[defined(name)]{\n      _key, honorific, name, role, affiliation, country, orcid, bio,\n      "email": select(showEmail == true => email, null),\n      photo{ asset, hotspot, crop, alt }\n    },\n    phone,\n    address\n  }\n': JOURNAL_CONTENT_QUERY_RESULT;
+    '\n  *[_type == "issue" && journal->slug.current == $journal && defined(slug.current)]\n    | order(year desc, volume desc, issueNumber desc){ \n  _id,\n  "slug": slug.current,\n  volume,\n  issueNumber,\n  year,\n  period,\n  isSpecialIssue,\n  title,\n  publishedAt,\n  coverImage{ asset, hotspot, crop, alt },\n  "articleCount": count(*[_type == "article" && issue._ref == ^._id])\n }\n': JOURNAL_ARCHIVE_QUERY_RESULT;
+    '\n  *[_type == "issue" && defined(slug.current) && defined(journal->slug.current)]{\n    "journal": journal->slug.current,\n    "issue": slug.current\n  }\n': ISSUE_PARAMS_QUERY_RESULT;
+    '\n  *[_type == "issue" && journal->slug.current == $journal && slug.current == $issue][0]{\n    \n  _id,\n  "slug": slug.current,\n  volume,\n  issueNumber,\n  year,\n  period,\n  isSpecialIssue,\n  title,\n  publishedAt,\n  coverImage{ asset, hotspot, crop, alt },\n  "articleCount": count(*[_type == "article" && issue._ref == ^._id])\n,\n    editorialNote,\n    "articles": *[_type == "article" && issue._ref == ^._id && defined(slug.current)] | order(firstPage asc, publishedDate asc){ \n  _id,\n  "title": coalesce(title, "Untitled article"),\n  "slug": slug.current,\n  articleType,\n  abstract,\n  firstPage,\n  lastPage,\n  publishedDate,\n  doi,\n  "authors": authors[defined(name)]{ name, affiliation, isCorresponding },\n  "pdfUrl": pdf.asset->url\n }\n  }\n': ISSUE_QUERY_RESULT;
+    '\n  *[_type == "journal" && defined(slug.current)] | order(title asc){\n    _id,\n    "title": coalesce(title, "Untitled journal"),\n    shortTitle,\n    "slug": slug.current,\n    description,\n    department,\n    publicationFrequency,\n    issnPrint,\n    issnOnline,\n    status,\n    "accent": accentColor.hex,\n    coverImage{ asset, hotspot, crop, alt },\n    logo{ asset, hotspot, crop, alt },\n    "issueCount": count(*[_type == "issue" && journal._ref == ^._id]),\n    "articleCount": count(*[_type == "article" && journal._ref == ^._id])\n  }\n': JOURNALS_DIRECTORY_QUERY_RESULT;
+    '\n  *[_type == "page" && slug.current == $slug][0]{\n    "title": coalesce(title, ""),\n    intro,\n    body,\n    seo{ metaTitle, metaDescription }\n  }\n': PAGE_QUERY_RESULT;
+    '\n  *[_type == "journal" && defined(slug.current)] | order(title asc){\n    "title": coalesce(title, ""), shortTitle, "slug": slug.current\n  }\n': SEARCH_JOURNALS_QUERY_RESULT;
+    '{\n  "results": *[\n    _type == "article" && defined(slug.current) && defined(journal->slug.current)\n    && ($journal == "" || journal->slug.current == $journal)\n    && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)\n  ] | score(boost(title match $terms, 4), boost(keywords[] match $terms, 2), authors[].name match $terms, abstract match $terms)\n    | order(_score desc, publishedDate desc) [$start...$end]{\n      _id,\n      "title": coalesce(title, "Untitled article"),\n      "slug": slug.current,\n      articleType,\n      abstract,\n      publishedDate,\n      "authors": authors[defined(name)].name,\n      "journal": journal->{ "title": coalesce(title, ""), shortTitle, "slug": slug.current, "accent": accentColor.hex },\n      "issue": issue->{ volume, issueNumber, year }\n    },\n  "total": count(*[\n    _type == "article" && defined(slug.current) && defined(journal->slug.current)\n    && ($journal == "" || journal->slug.current == $journal)\n    && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)\n  ])\n}': SEARCH_QUERY_RESULT;
   }
 }
 // Lets @sanity/client releases that predate the global registry read it too

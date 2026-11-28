@@ -75,3 +75,188 @@ export const FOOTER_JOURNALS_QUERY = defineQuery(`
     _id, "title": coalesce(title, "Untitled journal"), shortTitle, "slug": slug.current
   }
 `);
+
+// ---------------------------------------------------------------- Journals
+
+export const JOURNAL_SLUGS_QUERY = defineQuery(`
+  *[_type == "journal" && defined(slug.current)]{ "journal": slug.current }
+`);
+
+/** Identity + navigation data shared by every page inside a journal. */
+export const JOURNAL_CHROME_QUERY = defineQuery(`
+  *[_type == "journal" && slug.current == $journal][0]{
+    _id,
+    "title": coalesce(title, "Untitled journal"),
+    shortTitle,
+    "slug": slug.current,
+    tagline,
+    description,
+    department,
+    faculty,
+    "accent": accentColor.hex,
+    logo{ ${imageFields} },
+    coverImage{ ${imageFields} },
+    issnPrint,
+    issnOnline,
+    publicationFrequency,
+    language,
+    publisher,
+    license,
+    submissionEmail,
+    contactEmail,
+    status,
+    "hasCallForPapers": callForPapers.isActive == true,
+    seo{ metaTitle, metaDescription, ogImage{ ${imageFields} } }
+  }
+`);
+
+const articleListFields = /* groq */ `
+  _id,
+  "title": coalesce(title, "Untitled article"),
+  "slug": slug.current,
+  articleType,
+  abstract,
+  firstPage,
+  lastPage,
+  publishedDate,
+  doi,
+  "authors": authors[defined(name)]{ name, affiliation, isCorresponding },
+  "pdfUrl": pdf.asset->url
+`;
+
+const issueCardFields = /* groq */ `
+  _id,
+  "slug": slug.current,
+  volume,
+  issueNumber,
+  year,
+  period,
+  isSpecialIssue,
+  title,
+  publishedAt,
+  coverImage{ ${imageFields} },
+  "articleCount": count(*[_type == "article" && issue._ref == ^._id])
+`;
+
+export const JOURNAL_HOME_QUERY = defineQuery(`
+  *[_type == "journal" && slug.current == $journal][0]{
+    _id,
+    bannerImage{ ${imageFields} },
+    "editorInChief": editorialBoard[role == "Editor-in-Chief"][0]{ honorific, name, affiliation, photo{ ${imageFields} } },
+    callForPapers{ isActive, title, deadline },
+    "currentIssue": *[_type == "issue" && journal._ref == ^._id && defined(slug.current)] | order(publishedAt desc, volume desc, issueNumber desc)[0]{
+      ${issueCardFields},
+      "articles": *[_type == "article" && issue._ref == ^._id && defined(slug.current)] | order(firstPage asc, publishedDate asc){ ${articleListFields} }
+    },
+    "recentIssues": *[_type == "issue" && journal._ref == ^._id && defined(slug.current)] | order(publishedAt desc, volume desc, issueNumber desc)[1...5]{ ${issueCardFields} }
+  }
+`);
+
+/** Long-form content used by About, Board, Guidelines, Policies, CFP, Submit and Contact. */
+export const JOURNAL_CONTENT_QUERY = defineQuery(`
+  *[_type == "journal" && slug.current == $journal][0]{
+    _id,
+    startYear,
+    aimsAndScope,
+    authorGuidelines,
+    "templateUrl": manuscriptTemplate.asset->url,
+    "templateName": manuscriptTemplate.asset->originalFilename,
+    peerReviewPolicy,
+    ethicsPolicy,
+    plagiarismPolicy,
+    openAccessStatement,
+    copyrightPolicy,
+    archivingPolicy,
+    publicationFees,
+    indexing[]{ _key, name, url, logo{ ${imageFields} } },
+    callForPapers{ isActive, title, deadline, body },
+    editorialBoard[defined(name)]{
+      _key, honorific, name, role, affiliation, country, orcid, bio,
+      "email": select(showEmail == true => email, null),
+      photo{ ${imageFields} }
+    },
+    phone,
+    address
+  }
+`);
+
+export const JOURNAL_ARCHIVE_QUERY = defineQuery(`
+  *[_type == "issue" && journal->slug.current == $journal && defined(slug.current)]
+    | order(year desc, volume desc, issueNumber desc){ ${issueCardFields} }
+`);
+
+export const ISSUE_PARAMS_QUERY = defineQuery(`
+  *[_type == "issue" && defined(slug.current) && defined(journal->slug.current)]{
+    "journal": journal->slug.current,
+    "issue": slug.current
+  }
+`);
+
+export const ISSUE_QUERY = defineQuery(`
+  *[_type == "issue" && journal->slug.current == $journal && slug.current == $issue][0]{
+    ${issueCardFields},
+    editorialNote,
+    "articles": *[_type == "article" && issue._ref == ^._id && defined(slug.current)] | order(firstPage asc, publishedDate asc){ ${articleListFields} }
+  }
+`);
+
+export const JOURNALS_DIRECTORY_QUERY = defineQuery(`
+  *[_type == "journal" && defined(slug.current)] | order(title asc){
+    _id,
+    "title": coalesce(title, "Untitled journal"),
+    shortTitle,
+    "slug": slug.current,
+    description,
+    department,
+    publicationFrequency,
+    issnPrint,
+    issnOnline,
+    status,
+    "accent": accentColor.hex,
+    coverImage{ ${imageFields} },
+    logo{ ${imageFields} },
+    "issueCount": count(*[_type == "issue" && journal._ref == ^._id]),
+    "articleCount": count(*[_type == "article" && journal._ref == ^._id])
+  }
+`);
+
+export const PAGE_QUERY = defineQuery(`
+  *[_type == "page" && slug.current == $slug][0]{
+    "title": coalesce(title, ""),
+    intro,
+    body,
+    seo{ metaTitle, metaDescription }
+  }
+`);
+
+// ---------------------------------------------------------------- Search
+
+export const SEARCH_JOURNALS_QUERY = defineQuery(`
+  *[_type == "journal" && defined(slug.current)] | order(title asc){
+    "title": coalesce(title, ""), shortTitle, "slug": slug.current
+  }
+`);
+
+export const SEARCH_QUERY = defineQuery(`{
+  "results": *[
+    _type == "article" && defined(slug.current) && defined(journal->slug.current)
+    && ($journal == "" || journal->slug.current == $journal)
+    && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)
+  ] | score(boost(title match $terms, 4), boost(keywords[] match $terms, 2), authors[].name match $terms, abstract match $terms)
+    | order(_score desc, publishedDate desc) [$start...$end]{
+      _id,
+      "title": coalesce(title, "Untitled article"),
+      "slug": slug.current,
+      articleType,
+      abstract,
+      publishedDate,
+      "authors": authors[defined(name)].name,
+      "journal": journal->{ "title": coalesce(title, ""), shortTitle, "slug": slug.current, "accent": accentColor.hex },
+      "issue": issue->{ volume, issueNumber, year }
+    },
+  "total": count(*[
+    _type == "article" && defined(slug.current) && defined(journal->slug.current)
+    && ($journal == "" || journal->slug.current == $journal)
+    && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)
+  ])
+}`);
