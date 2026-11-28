@@ -17,10 +17,17 @@ export function loadEnv() {
   }
 }
 
+/**
+ * Write client. Auth comes from SANITY_API_WRITE_TOKEN, or, with
+ * `--network-secret`, from a proxy that attaches the token to requests
+ * (e.g. a Claude Code cloud environment network secret), so the token
+ * never has to exist in the workspace.
+ */
 export function writeClient() {
   loadEnv();
   const token = process.env.SANITY_API_WRITE_TOKEN;
-  if (!token) {
+  const viaProxy = process.argv.includes("--network-secret");
+  if (!token && !viaProxy) {
     console.error(
       "\n✖ SANITY_API_WRITE_TOKEN is not set.\n" +
         "  Create an Editor token at sanity.io/manage → project → API → Tokens,\n" +
@@ -32,7 +39,7 @@ export function writeClient() {
     projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID || "7pj9igpu",
     dataset: process.env.NEXT_PUBLIC_SANITY_DATASET || "production",
     apiVersion: process.env.NEXT_PUBLIC_SANITY_API_VERSION || "2026-11-01",
-    token,
+    token: token || undefined,
     useCdn: false,
   });
 }
