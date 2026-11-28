@@ -45,6 +45,7 @@ async function JournalShell({ children, params }: { children: React.ReactNode; p
       </main>
       <SiteFooter settings={resolved} journals={footerJournals} />
       <BackToTop />
+      <div id="journal-overlays" />
     </div>
   );
 }

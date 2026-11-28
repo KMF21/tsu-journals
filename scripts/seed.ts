@@ -12,8 +12,6 @@ import { ref, withKeys } from "./lib/blocks";
 import { writeClient } from "./lib/env";
 import { buildSamplePdf } from "./lib/pdf";
 
-export const SAMPLE_ANNOUNCEMENT = "Preview: this site is showing sample content while the first journals are prepared.";
-
 const DRY_RUN = process.argv.includes("--dry-run");
 
 /** --dry-run: build every document and PDF, validate them, but send nothing to Sanity. */
@@ -91,9 +89,8 @@ async function seedSiteSettings() {
         "TSU Journals is the open-access publishing platform for the departmental journals of Taraba State University, Jalingo.",
       contact: { address: "Taraba State University, Jalingo, Taraba State, Nigeria" },
     })
-    .set({ announcement: { text: SAMPLE_ANNOUNCEMENT, href: "/journals" } })
     .commit();
-  console.log("✓ Site settings (empty fields filled, preview banner on)");
+  console.log("✓ Site settings (empty fields filled)");
 }
 
 async function seedAboutPage() {

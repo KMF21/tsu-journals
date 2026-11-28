@@ -1,6 +1,7 @@
 import { ChevronDown, FileDown, Mail } from "lucide-react";
 import Link from "next/link";
 
+import { ABSTRACT_LIMITS, truncate } from "@/lib/format";
 import type { ArticleListData } from "@/sanity/lib/types";
 
 /** Table-of-contents row: title, authors, pages, type, abstract expander, PDF link. */
@@ -44,7 +45,14 @@ export function ArticleListItem({ article, journalSlug }: { article: ArticleList
               Abstract
               <ChevronDown className="size-4 transition group-open/abs:rotate-180" aria-hidden />
             </summary>
-            <p className="mt-3 rounded-xl bg-surface-alt p-4 font-serif leading-relaxed">{article.abstract}</p>
+            <p className="mt-3 rounded-xl bg-surface-alt p-4 font-serif leading-relaxed">
+              {truncate(article.abstract, ABSTRACT_LIMITS.toc)}{" "}
+              {article.abstract.length > ABSTRACT_LIMITS.toc ? (
+                <Link href={href} className="font-sans text-sm font-semibold whitespace-nowrap text-accent hover:underline">
+                  Read full abstract
+                </Link>
+              ) : null}
+            </p>
           </details>
         ) : null}
         <Link href={href} className="font-semibold text-ink hover:text-accent">

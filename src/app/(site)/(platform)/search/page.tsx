@@ -6,7 +6,7 @@ import { Suspense } from "react";
 
 import { EmptyState } from "@/components/ui/EmptyState";
 import { PageTitleBand } from "@/components/ui/PageTitleBand";
-import { formatAuthors, formatDate } from "@/lib/format";
+import { ABSTRACT_LIMITS, formatAuthors, formatDate, truncate } from "@/lib/format";
 import { SEARCH_PAGE_SIZE, getSearchJournals, searchArticles } from "@/sanity/lib/data";
 
 export const metadata: Metadata = {
@@ -118,7 +118,7 @@ async function SearchResults({ searchParams }: { searchParams: SearchParams }) {
                   {formatAuthors(r.authors, 3)}
                   {r.publishedDate ? ` · ${formatDate(r.publishedDate)}` : ""}
                 </p>
-                {r.abstract ? <p className="mt-3 line-clamp-3 text-[0.95rem]">{r.abstract}</p> : null}
+                {r.abstract ? <p className="mt-3 text-[0.95rem]">{truncate(r.abstract, ABSTRACT_LIMITS.search)}</p> : null}
               </li>
             ))}
           </ul>

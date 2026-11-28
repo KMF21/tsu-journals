@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 
 import { SectionTitle } from "@/components/ui/SectionTitle";
-import { formatAuthors, formatDate } from "@/lib/format";
+import { ABSTRACT_LIMITS, formatAuthors, formatDate, truncate } from "@/lib/format";
 import type { ArticleSummary } from "@/sanity/lib/types";
 
 export function LatestArticles({ articles }: { articles: ArticleSummary[] }) {
@@ -50,7 +50,7 @@ export function LatestArticles({ articles }: { articles: ArticleSummary[] }) {
                           {a.title}
                         </Link>
                       </h3>
-                      {a.abstract ? <p className="mt-3 line-clamp-3 text-[0.95rem]">{a.abstract}</p> : null}
+                      {a.abstract ? <p className="mt-3 text-[0.95rem]">{truncate(a.abstract, ABSTRACT_LIMITS.card)}</p> : null}
                       <div className="mt-auto space-y-2 border-t border-line pt-4 text-sm text-muted">
                         <p className="flex items-center gap-2">
                           <Users className="size-4 shrink-0" aria-hidden />

@@ -52,7 +52,7 @@ Never commit `.env.local` or paste tokens into chat or issues. Add production va
 | `pnpm typecheck` | Type check |
 | `pnpm seed` | Create the sample content (needs `SANITY_API_WRITE_TOKEN`) |
 | `pnpm seed -- --dry-run` | Build all sample documents and PDFs without writing anything |
-| `pnpm seed:clean` | Remove all sample content (`seed-*` documents, their PDFs and the preview banner) |
+| `pnpm seed:clean` | Remove all sample content (`seed-*` documents and their PDFs) |
 | `pnpm typegen` | Extract the Sanity schema and regenerate `src/sanity/types.ts` (run after changing schemas or GROQ queries) |
 
 Run `pnpm tsc --noEmit && pnpm lint && pnpm build` before every push.
@@ -79,7 +79,7 @@ src/styles/globals.css      Design tokens and base styles
 
 - **[Sample] Journal of Accounting and Finance Research (JAFR)**: full identity, every policy, a 6-person placeholder board, an open call for papers, 2 issues and 8 articles with generated PDFs
 - **[Sample] Journal of Economics and Development Studies (JEDS)**: a second journal in a different accent colour, 1 issue and 2 articles
-- An About page, empty Site settings fields filled, and a preview banner
+- An About page, and any empty Site settings fields filled
 
 All sample documents have ids starting with `seed-` (never a dot: Sanity keeps documents with dotted ids private, so the public site could not see them); placeholder people use surnames such as Sample, Placeholder, Example and Demo, and the ISSN is `0000-0000`. Run `pnpm seed:clean` to remove everything when real content arrives. Real content is never touched.
 
