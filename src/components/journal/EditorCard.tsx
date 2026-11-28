@@ -14,13 +14,21 @@ function OrcidIcon() {
   );
 }
 
-export function EditorCard({ member, featured = false }: { member: BoardMemberData; featured?: boolean }) {
+export function EditorCard({
+  member,
+  featured = false,
+  className = "",
+}: {
+  member: BoardMemberData;
+  featured?: boolean;
+  className?: string;
+}) {
   const fullName = [member.honorific, member.name].filter(Boolean).join(" ");
   return (
     <div
-      className={`flex h-full gap-4 rounded-(--radius-card) bg-white p-5 shadow-(--shadow-soft) ${
+      className={`flex gap-4 rounded-(--radius-card) bg-white p-5 shadow-(--shadow-soft) ${
         featured ? "border-t-4 border-accent md:p-7" : ""
-      }`}
+      } ${className}`}
     >
       <span
         className={`relative shrink-0 overflow-hidden rounded-full bg-accent-tint ${featured ? "size-24" : "size-16"}`}
@@ -43,7 +51,9 @@ export function EditorCard({ member, featured = false }: { member: BoardMemberDa
         <p className="text-xs font-semibold tracking-wider text-accent uppercase">{member.role}</p>
         <p className={`mt-1 font-heading font-semibold text-ink ${featured ? "text-xl" : ""}`}>{fullName}</p>
         {member.affiliation ? <p className="mt-1 text-sm">{member.affiliation}</p> : null}
-        {member.country ? <p className="text-sm text-muted">{member.country}</p> : null}
+        {member.country && !member.affiliation?.toLowerCase().includes(member.country.toLowerCase()) ? (
+          <p className="text-sm text-muted">{member.country}</p>
+        ) : null}
         {featured && member.bio ? <p className="mt-3 text-sm leading-relaxed">{member.bio}</p> : null}
         <div className="mt-2 flex flex-wrap items-center gap-3 text-sm">
           {member.orcid ? (

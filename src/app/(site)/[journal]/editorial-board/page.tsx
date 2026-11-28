@@ -64,7 +64,7 @@ export default async function EditorialBoardPage({ params }: { params: JournalPa
                 <ul className={`grid gap-5 ${featured ? "md:grid-cols-2" : "md:grid-cols-2 lg:grid-cols-3"}`}>
                   {list.map((m) => (
                     <li key={m._key}>
-                      <EditorCard member={m} featured={featured} />
+                      <EditorCard member={m} featured={featured} className="h-full" />
                     </li>
                   ))}
                 </ul>

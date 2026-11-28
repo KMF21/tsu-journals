@@ -22,9 +22,9 @@ export function JournalDirectory({ journals }: { journals: JournalSummary[] }) {
 
         {journals.length ? (
           <>
-            <ul className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-4">
+            <ul className="flex flex-wrap justify-center gap-x-6 gap-y-10">
               {journals.map((j) => (
-                <li key={j._id}>
+                <li key={j._id} className="w-[calc(50%-0.75rem)] sm:w-[calc(33.333%-1rem)] lg:w-[calc(25%-1.125rem)]">
                   <Link
                     href={`/${j.slug}`}
                     style={{ "--tile": j.accent || "var(--primary)" } as CSSProperties}

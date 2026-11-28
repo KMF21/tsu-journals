@@ -156,7 +156,7 @@ export default async function JournalHomePage({ params }: { params: JournalParam
           ) : null}
         </div>
 
-        <aside className="space-y-6">
+        <aside className="space-y-6 lg:self-start">
           {home?.callForPapers?.isActive ? (
             <Link
               href={`${base}/call-for-papers`}
