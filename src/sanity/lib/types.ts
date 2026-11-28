@@ -5,6 +5,7 @@
 import type { SanityImageSource } from "@sanity/image-url";
 
 import type {
+  ARTICLE_QUERY_RESULT,
   FOOTER_JOURNALS_QUERY_RESULT,
   HOME_QUERY_RESULT,
   ISSUE_QUERY_RESULT,
@@ -35,3 +36,4 @@ export type ArticleListData = IssueData["articles"][number];
 export type BoardMemberData = NonNullable<JournalContent["editorialBoard"]>[number];
 export type DirectoryJournal = JOURNALS_DIRECTORY_QUERY_RESULT[number];
 export type SearchResult = SEARCH_QUERY_RESULT["results"][number];
+export type ArticleData = Omit<NonNullable<ARTICLE_QUERY_RESULT>, "slug"> & { slug: string };

@@ -1,5 +1,8 @@
 import { fetchPublished } from "@/sanity/lib/live";
 import {
+  ARTICLE_PARAMS_QUERY,
+  ARTICLE_PDF_QUERY,
+  ARTICLE_QUERY,
   FOOTER_JOURNALS_QUERY,
   HOME_QUERY,
   ISSUE_PARAMS_QUERY,
@@ -14,6 +17,7 @@ import {
   SEARCH_JOURNALS_QUERY,
   SEARCH_QUERY,
   SITE_SETTINGS_QUERY,
+  SITEMAP_QUERY,
 } from "@/sanity/lib/queries";
 
 /** Placeholder param so Cache Components can validate routes before any content exists. */
@@ -58,3 +62,15 @@ export async function searchArticles(q: string, journal: string, page: number) {
   const start = (page - 1) * SEARCH_PAGE_SIZE;
   return fetchPublished(SEARCH_QUERY, { terms, journal, start, end: start + SEARCH_PAGE_SIZE });
 }
+
+export async function getArticleStaticParams() {
+  const rows = (await fetchPublished(ARTICLE_PARAMS_QUERY)) ?? [];
+  return rows.length
+    ? rows.map((r) => ({ journal: r.journal, article: r.article }))
+    : [{ journal: PLACEHOLDER, article: PLACEHOLDER }];
+}
+
+export const getArticle = (journal: string, article: string) => fetchPublished(ARTICLE_QUERY, { journal, article });
+export const getArticlePdf = (journal: string, article: string) =>
+  fetchPublished(ARTICLE_PDF_QUERY, { journal, article });
+export const getSitemapData = () => fetchPublished(SITEMAP_QUERY);

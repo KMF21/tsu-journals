@@ -101,8 +101,8 @@ Fields marked as recommended show **warnings** (not errors) when empty, so edito
 
 - [x] Milestone 1: scaffold, embedded Studio, Live Content API, design tokens
 - [x] Milestone 2: content model (site settings, journal, issue, article, page) and Studio structure
-- [ ] Milestone 3: design system and platform pages
-- [ ] Milestone 4: journal pages with per-journal theming
-- [ ] Milestone 5: article pages, same-domain PDFs, Google Scholar metadata, sitemap
+- [x] Milestone 3: design system and platform pages
+- [x] Milestone 4: journal pages with per-journal theming
+- [x] Milestone 5: article pages, same-domain PDFs, Google Scholar metadata, sitemap
 - [ ] Milestone 6: search, accessibility and performance polish
 - [ ] Milestone 7: seed data, editor guide, deployment notes

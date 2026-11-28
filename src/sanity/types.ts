@@ -1125,6 +1125,107 @@ export type SEARCH_QUERY_RESULT = {
   total: number;
 };
 
+// Source: src/sanity/lib/queries.ts
+// Variable: ARTICLE_PARAMS_QUERY
+// Query: *[_type == "article" && defined(slug.current) && defined(journal->slug.current)]{    "journal": journal->slug.current,    "article": slug.current  }
+export type ARTICLE_PARAMS_QUERY_RESULT = Array<{
+  journal: string | null;
+  article: string;
+}>;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: ARTICLE_QUERY
+// Query: *[_type == "article" && journal->slug.current == $journal && slug.current == $article][0]{    _id,    _updatedAt,    "title": coalesce(title, "Untitled article"),    "slug": slug.current,    articleType,    abstract,    keywords,    firstPage,    lastPage,    articleNumber,    receivedDate,    acceptedDate,    publishedDate,    doi,    licenseOverride,    funding,    conflictOfInterest,    acknowledgements,    references,    "authors": authors[defined(name)]{ _key, name, affiliation, orcid, isCorresponding,      "email": select(isCorresponding == true => email, null) },    "pdf": pdf.asset->{ url, size, originalFilename },    "issue": issue->{ _id, "slug": slug.current, volume, issueNumber, year, period, isSpecialIssue, title },    "related": *[_type == "article" && issue._ref == ^.issue._ref && _id != ^._id && defined(slug.current)]      | order(firstPage asc)[0...4]{ _id, "title": coalesce(title, "Untitled article"), "slug": slug.current,        "authors": authors[defined(name)].name, firstPage, lastPage }  }
+export type ARTICLE_QUERY_RESULT = {
+  _id: string;
+  _updatedAt: string;
+  title: string | "Untitled article";
+  slug: string | null;
+  articleType:
+    | "Book Review"
+    | "Case Study"
+    | "Editorial"
+    | "Research Article"
+    | "Review Article"
+    | "Short Communication"
+    | null;
+  abstract: string | null;
+  keywords: Array<string> | null;
+  firstPage: number | null;
+  lastPage: number | null;
+  articleNumber: string | null;
+  receivedDate: string | null;
+  acceptedDate: string | null;
+  publishedDate: string | null;
+  doi: string | null;
+  licenseOverride:
+    "CC-BY-4.0" | "CC-BY-NC-4.0" | "CC-BY-NC-ND-4.0" | "CC-BY-SA-4.0" | null;
+  funding: string | null;
+  conflictOfInterest: string | null;
+  acknowledgements: string | null;
+  references: Array<string> | null;
+  authors: Array<{
+    _key: string;
+    name: string | null;
+    affiliation: string | null;
+    orcid: string | null;
+    isCorresponding: boolean | null;
+    email: string | null;
+  }> | null;
+  pdf: {
+    url: string | null;
+    size: number | null;
+    originalFilename: string | null;
+  } | null;
+  issue: {
+    _id: string;
+    slug: string | null;
+    volume: number | null;
+    issueNumber: number | null;
+    year: number | null;
+    period: string | null;
+    isSpecialIssue: boolean | null;
+    title: string | null;
+  } | null;
+  related: Array<{
+    _id: string;
+    title: string | "Untitled article";
+    slug: string;
+    authors: Array<string | null> | null;
+    firstPage: number | null;
+    lastPage: number | null;
+  }>;
+} | null;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: ARTICLE_PDF_QUERY
+// Query: *[_type == "article" && journal->slug.current == $journal && slug.current == $article][0]{    "slug": slug.current,    "url": pdf.asset->url,    "mimeType": pdf.asset->mimeType  }
+export type ARTICLE_PDF_QUERY_RESULT = {
+  slug: string | null;
+  url: string | null;
+  mimeType: string | null;
+} | null;
+
+// Source: src/sanity/lib/queries.ts
+// Variable: SITEMAP_QUERY
+// Query: {  "journals": *[_type == "journal" && defined(slug.current) && status != "archived"]{ "slug": slug.current, _updatedAt },  "issues": *[_type == "issue" && defined(slug.current) && defined(journal->slug.current)]{    "slug": slug.current, "journal": journal->slug.current, _updatedAt },  "articles": *[_type == "article" && defined(slug.current) && defined(journal->slug.current)]{    "slug": slug.current, "journal": journal->slug.current, _updatedAt }}
+export type SITEMAP_QUERY_RESULT = {
+  journals: Array<{
+    slug: string;
+    _updatedAt: string;
+  }>;
+  issues: Array<{
+    slug: string;
+    journal: string | null;
+    _updatedAt: string;
+  }>;
+  articles: Array<{
+    slug: string;
+    journal: string | null;
+    _updatedAt: string;
+  }>;
+};
+
 // Query TypeMap
 declare global {
   interface SanityQueries {
@@ -1142,6 +1243,10 @@ declare global {
     '\n  *[_type == "page" && slug.current == $slug][0]{\n    "title": coalesce(title, ""),\n    intro,\n    body,\n    seo{ metaTitle, metaDescription }\n  }\n': PAGE_QUERY_RESULT;
     '\n  *[_type == "journal" && defined(slug.current)] | order(title asc){\n    "title": coalesce(title, ""), shortTitle, "slug": slug.current\n  }\n': SEARCH_JOURNALS_QUERY_RESULT;
     '{\n  "results": *[\n    _type == "article" && defined(slug.current) && defined(journal->slug.current)\n    && ($journal == "" || journal->slug.current == $journal)\n    && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)\n  ] | score(boost(title match $terms, 4), boost(keywords[] match $terms, 2), authors[].name match $terms, abstract match $terms)\n    | order(_score desc, publishedDate desc) [$start...$end]{\n      _id,\n      "title": coalesce(title, "Untitled article"),\n      "slug": slug.current,\n      articleType,\n      abstract,\n      publishedDate,\n      "authors": authors[defined(name)].name,\n      "journal": journal->{ "title": coalesce(title, ""), shortTitle, "slug": slug.current, "accent": accentColor.hex },\n      "issue": issue->{ volume, issueNumber, year }\n    },\n  "total": count(*[\n    _type == "article" && defined(slug.current) && defined(journal->slug.current)\n    && ($journal == "" || journal->slug.current == $journal)\n    && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)\n  ])\n}': SEARCH_QUERY_RESULT;
+    '\n  *[_type == "article" && defined(slug.current) && defined(journal->slug.current)]{\n    "journal": journal->slug.current,\n    "article": slug.current\n  }\n': ARTICLE_PARAMS_QUERY_RESULT;
+    '\n  *[_type == "article" && journal->slug.current == $journal && slug.current == $article][0]{\n    _id,\n    _updatedAt,\n    "title": coalesce(title, "Untitled article"),\n    "slug": slug.current,\n    articleType,\n    abstract,\n    keywords,\n    firstPage,\n    lastPage,\n    articleNumber,\n    receivedDate,\n    acceptedDate,\n    publishedDate,\n    doi,\n    licenseOverride,\n    funding,\n    conflictOfInterest,\n    acknowledgements,\n    references,\n    "authors": authors[defined(name)]{ _key, name, affiliation, orcid, isCorresponding,\n      "email": select(isCorresponding == true => email, null) },\n    "pdf": pdf.asset->{ url, size, originalFilename },\n    "issue": issue->{ _id, "slug": slug.current, volume, issueNumber, year, period, isSpecialIssue, title },\n    "related": *[_type == "article" && issue._ref == ^.issue._ref && _id != ^._id && defined(slug.current)]\n      | order(firstPage asc)[0...4]{ _id, "title": coalesce(title, "Untitled article"), "slug": slug.current,\n        "authors": authors[defined(name)].name, firstPage, lastPage }\n  }\n': ARTICLE_QUERY_RESULT;
+    '\n  *[_type == "article" && journal->slug.current == $journal && slug.current == $article][0]{\n    "slug": slug.current,\n    "url": pdf.asset->url,\n    "mimeType": pdf.asset->mimeType\n  }\n': ARTICLE_PDF_QUERY_RESULT;
+    '{\n  "journals": *[_type == "journal" && defined(slug.current) && status != "archived"]{ "slug": slug.current, _updatedAt },\n  "issues": *[_type == "issue" && defined(slug.current) && defined(journal->slug.current)]{\n    "slug": slug.current, "journal": journal->slug.current, _updatedAt },\n  "articles": *[_type == "article" && defined(slug.current) && defined(journal->slug.current)]{\n    "slug": slug.current, "journal": journal->slug.current, _updatedAt }\n}': SITEMAP_QUERY_RESULT;
   }
 }
 // Lets @sanity/client releases that predate the global registry read it too

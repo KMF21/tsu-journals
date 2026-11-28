@@ -260,3 +260,59 @@ export const SEARCH_QUERY = defineQuery(`{
     && (title match $terms || abstract match $terms || keywords[] match $terms || authors[].name match $terms)
   ])
 }`);
+
+// ---------------------------------------------------------------- Articles
+
+export const ARTICLE_PARAMS_QUERY = defineQuery(`
+  *[_type == "article" && defined(slug.current) && defined(journal->slug.current)]{
+    "journal": journal->slug.current,
+    "article": slug.current
+  }
+`);
+
+export const ARTICLE_QUERY = defineQuery(`
+  *[_type == "article" && journal->slug.current == $journal && slug.current == $article][0]{
+    _id,
+    _updatedAt,
+    "title": coalesce(title, "Untitled article"),
+    "slug": slug.current,
+    articleType,
+    abstract,
+    keywords,
+    firstPage,
+    lastPage,
+    articleNumber,
+    receivedDate,
+    acceptedDate,
+    publishedDate,
+    doi,
+    licenseOverride,
+    funding,
+    conflictOfInterest,
+    acknowledgements,
+    references,
+    "authors": authors[defined(name)]{ _key, name, affiliation, orcid, isCorresponding,
+      "email": select(isCorresponding == true => email, null) },
+    "pdf": pdf.asset->{ url, size, originalFilename },
+    "issue": issue->{ _id, "slug": slug.current, volume, issueNumber, year, period, isSpecialIssue, title },
+    "related": *[_type == "article" && issue._ref == ^.issue._ref && _id != ^._id && defined(slug.current)]
+      | order(firstPage asc)[0...4]{ _id, "title": coalesce(title, "Untitled article"), "slug": slug.current,
+        "authors": authors[defined(name)].name, firstPage, lastPage }
+  }
+`);
+
+export const ARTICLE_PDF_QUERY = defineQuery(`
+  *[_type == "article" && journal->slug.current == $journal && slug.current == $article][0]{
+    "slug": slug.current,
+    "url": pdf.asset->url,
+    "mimeType": pdf.asset->mimeType
+  }
+`);
+
+export const SITEMAP_QUERY = defineQuery(`{
+  "journals": *[_type == "journal" && defined(slug.current) && status != "archived"]{ "slug": slug.current, _updatedAt },
+  "issues": *[_type == "issue" && defined(slug.current) && defined(journal->slug.current)]{
+    "slug": slug.current, "journal": journal->slug.current, _updatedAt },
+  "articles": *[_type == "article" && defined(slug.current) && defined(journal->slug.current)]{
+    "slug": slug.current, "journal": journal->slug.current, _updatedAt }
+}`);
