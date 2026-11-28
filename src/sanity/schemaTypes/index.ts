@@ -1,7 +1,9 @@
 import type { SchemaTypeDefinition } from "sanity";
 
-/** Document and object types. Populated in Milestone 2. */
-export const schemaTypes: SchemaTypeDefinition[] = [];
+import { siteSettings } from "./siteSettings";
 
-/** Documents that exist exactly once (e.g. site settings). */
-export const singletonTypes = new Set<string>([]);
+/** Document and object types. Journal, issue, article and page follow in Milestone 2. */
+export const schemaTypes: SchemaTypeDefinition[] = [siteSettings];
+
+/** Documents that exist exactly once. */
+export const singletonTypes = new Set<string>(["siteSettings"]);
