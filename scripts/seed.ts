@@ -4,7 +4,7 @@
  * Creates sample content so TSU Journals can be previewed end to end:
  * site settings (only fields that are empty), an About page, a full sample
  * Accounting journal (2 issues, 8 articles with generated PDFs) and a second
- * sample journal. Every document id starts with "seed." and is removed by
+ * sample journal. Every document id starts with "seed-" and is removed by
  * `pnpm seed:clean`. Safe to re-run: documents are replaced, not duplicated.
  */
 import { ABOUT_PAGE, JOURNALS, SAMPLE_EMAIL, type SampleArticle, type SampleJournal } from "./seed-data";
@@ -98,7 +98,7 @@ async function seedSiteSettings() {
 
 async function seedAboutPage() {
   await client.createOrReplace({
-    _id: "seed.page.about",
+    _id: "seed-page-about",
     _type: "page",
     title: "About TSU Journals",
     slug: { _type: "slug", current: "about" },
@@ -196,7 +196,18 @@ async function seedJournal(j: SampleJournal) {
   console.log(`✓ ${j.shortTitle}: journal, ${j.issues.length} issue(s), ${articleCount} article(s) with PDFs`);
 }
 
+/** Sanity hides documents whose id contains a dot from public (token-less) reads. */
+function assertPublicIds() {
+  const ids = [
+    "seed-page-about",
+    ...JOURNALS.flatMap((j) => [j.id, ...j.issues.flatMap((i) => [i.id, ...i.articles.map((a) => a.id)])]),
+  ];
+  const bad = ids.filter((id) => id.includes(".") || !id.startsWith("seed-"));
+  if (bad.length) throw new Error(`Invalid sample ids (must start with "seed-" and contain no dots): ${bad.join(", ")}`);
+}
+
 async function main() {
+  assertPublicIds();
   console.log("Seeding sample content…");
   await seedSiteSettings();
   await seedAboutPage();
@@ -204,7 +215,7 @@ async function main() {
   if (DRY_RUN) {
     const d = client as unknown as ReturnType<typeof dryRunClient>;
     const counts = d.docs.reduce<Record<string, number>>((acc, x) => ((acc[x._type] = (acc[x._type] ?? 0) + 1), acc), {});
-    const nonSeed = d.docs.filter((x) => !x._id.startsWith("seed."));
+    const nonSeed = d.docs.filter((x) => !x._id.startsWith("seed-"));
     console.log("\nDry run (nothing written):", counts, `· ${d.uploads()} PDFs generated`);
     if (nonSeed.length) throw new Error(`Non-seed ids found: ${nonSeed.map((x) => x._id).join(", ")}`);
     return;

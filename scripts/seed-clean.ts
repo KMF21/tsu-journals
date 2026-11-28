@@ -2,7 +2,7 @@
  * pnpm seed:clean
  *
  * Removes all sample content created by `pnpm seed`: every document whose id
- * starts with "seed." (and any Studio drafts of them), the sample PDF files,
+ * starts with "seed-" (or the older "seed." prefix), any Studio drafts of them, the sample PDF files,
  * and the preview banner. Real content is never touched.
  */
 import { writeClient } from "./lib/env";
@@ -13,7 +13,10 @@ const client = writeClient();
 
 async function main() {
   const docs = await client.fetch<{ _id: string; _type: string; pdfAsset?: string }[]>(
-    `*[_id in path("seed.**") || _id in path("drafts.seed.**")]{ _id, _type, "pdfAsset": pdf.asset._ref }`,
+    `*[
+      string::startsWith(_id, "seed-") || string::startsWith(_id, "drafts.seed-") ||
+      _id in path("seed.**") || _id in path("drafts.seed.**")
+    ]{ _id, _type, "pdfAsset": pdf.asset._ref }`,
   );
   if (!docs.length) {
     console.log("No sample content found.");

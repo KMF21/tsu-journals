@@ -151,7 +151,7 @@ const guidelines = (journal: string, shortTitle: string) => [
 
 const jafrArticles1: SampleArticle[] = [
   {
-    id: "seed.article.jafr-tax-compliance-smes",
+    id: "seed-article-jafr-tax-compliance-smes",
     slug: "tax-compliance-behaviour-among-smes-in-jalingo-metropolis",
     title: "Tax Compliance Behaviour Among Small and Medium Enterprises in Jalingo Metropolis",
     articleType: "Research Article",
@@ -173,7 +173,7 @@ const jafrArticles1: SampleArticle[] = [
     ],
   },
   {
-    id: "seed.article.jafr-ifrs-adoption",
+    id: "seed-article-jafr-ifrs-adoption",
     slug: "ifrs-adoption-and-financial-reporting-quality-of-listed-firms",
     title: "IFRS Adoption and Financial Reporting Quality of Listed Consumer Goods Firms in Nigeria",
     articleType: "Research Article",
@@ -195,7 +195,7 @@ const jafrArticles1: SampleArticle[] = [
     ],
   },
   {
-    id: "seed.article.jafr-audit-quality",
+    id: "seed-article-jafr-audit-quality",
     slug: "audit-committee-characteristics-and-audit-quality",
     title: "Audit Committee Characteristics and Audit Quality: Evidence from Nigerian Deposit Money Banks",
     articleType: "Research Article",
@@ -216,7 +216,7 @@ const jafrArticles1: SampleArticle[] = [
     ],
   },
   {
-    id: "seed.article.jafr-public-sector-review",
+    id: "seed-article-jafr-public-sector-review",
     slug: "forensic-accounting-and-fraud-control-in-the-public-sector-a-review",
     title: "Forensic Accounting and Fraud Control in the Nigerian Public Sector: A Review",
     articleType: "Review Article",
@@ -237,7 +237,7 @@ const jafrArticles1: SampleArticle[] = [
 
 const jafrArticles2: SampleArticle[] = [
   {
-    id: "seed.article.jafr-mobile-money",
+    id: "seed-article-jafr-mobile-money",
     slug: "mobile-money-adoption-and-financial-inclusion-in-rural-taraba",
     title: "Mobile Money Adoption and Financial Inclusion in Rural Communities of Taraba State",
     articleType: "Research Article",
@@ -258,7 +258,7 @@ const jafrArticles2: SampleArticle[] = [
     ],
   },
   {
-    id: "seed.article.jafr-budget-transparency",
+    id: "seed-article-jafr-budget-transparency",
     slug: "budget-transparency-and-service-delivery-in-local-governments",
     title: "Budget Transparency and Service Delivery in Selected Local Government Councils",
     articleType: "Research Article",
@@ -280,7 +280,7 @@ const jafrArticles2: SampleArticle[] = [
     ],
   },
   {
-    id: "seed.article.jafr-cost-accounting-case",
+    id: "seed-article-jafr-cost-accounting-case",
     slug: "cost-accounting-practices-in-a-rice-processing-cluster-a-case-study",
     title: "Cost Accounting Practices in a Rice Processing Cluster: A Case Study",
     articleType: "Case Study",
@@ -298,7 +298,7 @@ const jafrArticles2: SampleArticle[] = [
     ],
   },
   {
-    id: "seed.article.jafr-editorial",
+    id: "seed-article-jafr-editorial",
     slug: "editorial-advancing-accounting-research-in-north-east-nigeria",
     title: "Editorial: Advancing Accounting Research in North-East Nigeria",
     articleType: "Editorial",
@@ -317,7 +317,7 @@ const jafrArticles2: SampleArticle[] = [
 
 export const JOURNALS: SampleJournal[] = [
   {
-    id: "seed.journal.jafr",
+    id: "seed-journal-jafr",
     title: "[Sample] Journal of Accounting and Finance Research",
     shortTitle: "JAFR",
     slug: "jafr",
@@ -372,7 +372,7 @@ export const JOURNALS: SampleJournal[] = [
     ],
     issues: [
       {
-        id: "seed.issue.jafr-v1-i1",
+        id: "seed-issue-jafr-v1-i1",
         volume: 1,
         issueNumber: 1,
         year: 2026,
@@ -384,7 +384,7 @@ export const JOURNALS: SampleJournal[] = [
         articles: jafrArticles1,
       },
       {
-        id: "seed.issue.jafr-v1-i2",
+        id: "seed-issue-jafr-v1-i2",
         volume: 1,
         issueNumber: 2,
         year: 2026,
@@ -395,7 +395,7 @@ export const JOURNALS: SampleJournal[] = [
     ],
   },
   {
-    id: "seed.journal.jeds",
+    id: "seed-journal-jeds",
     title: "[Sample] Journal of Economics and Development Studies",
     shortTitle: "JEDS",
     slug: "jeds",
@@ -420,7 +420,7 @@ export const JOURNALS: SampleJournal[] = [
     ],
     issues: [
       {
-        id: "seed.issue.jeds-v1-i1",
+        id: "seed-issue-jeds-v1-i1",
         volume: 1,
         issueNumber: 1,
         year: 2026,
@@ -428,7 +428,7 @@ export const JOURNALS: SampleJournal[] = [
         publishedAt: "2026-10-30",
         articles: [
           {
-            id: "seed.article.jeds-agric-credit",
+            id: "seed-article-jeds-agric-credit",
             slug: "access-to-agricultural-credit-and-farm-productivity",
             title: "Access to Agricultural Credit and Farm Productivity Among Smallholder Maize Farmers",
             articleType: "Research Article",
@@ -447,7 +447,7 @@ export const JOURNALS: SampleJournal[] = [
             references: [],
           },
           {
-            id: "seed.article.jeds-youth-unemployment",
+            id: "seed-article-jeds-youth-unemployment",
             slug: "youth-unemployment-and-entrepreneurship-programmes",
             title: "Youth Unemployment and the Effectiveness of State Entrepreneurship Programmes",
             articleType: "Short Communication",
