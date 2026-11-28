@@ -6,7 +6,7 @@ import { journalMetadata, requireJournal, type JournalParams } from "@/lib/journ
 import { getJournalContent } from "@/sanity/lib/data";
 
 export async function generateMetadata({ params }: { params: JournalParams }) {
-  return journalMetadata(params, "Submit a manuscript");
+  return journalMetadata(params, "Submit a manuscript", "submit");
 }
 
 export default async function SubmitPage({ params }: { params: JournalParams }) {

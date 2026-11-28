@@ -4,17 +4,17 @@ import { WhyPublish } from "@/components/home/WhyPublish";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { PageTitleBand } from "@/components/ui/PageTitleBand";
 import { RichText } from "@/components/ui/RichText";
+import { SITE, pageMeta } from "@/lib/seo";
 import { resolveSettings } from "@/lib/site";
 import { getPage, getSiteSettings } from "@/sanity/lib/data";
 
 export async function generateMetadata(): Promise<Metadata> {
   const page = await getPage("about");
-  return {
+  return pageMeta({
     title: page?.seo?.metaTitle || page?.title || "About TSU Journals",
-    description:
-      page?.seo?.metaDescription ||
-      "TSU Journals is the open-access publishing platform for the departmental journals of Taraba State University, Jalingo.",
-  };
+    description: page?.seo?.metaDescription || page?.intro || SITE.description,
+    path: "/about",
+  });
 }
 
 export default async function AboutPage() {

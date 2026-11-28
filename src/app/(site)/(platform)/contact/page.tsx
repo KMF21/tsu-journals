@@ -3,13 +3,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { PageTitleBand } from "@/components/ui/PageTitleBand";
+import { pageMeta } from "@/lib/seo";
 import { resolveSettings } from "@/lib/site";
 import { getSiteSettings } from "@/sanity/lib/data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Contact",
-  description: "Contact the TSU Journals team at Taraba State University, Jalingo.",
-};
+  description: "Contact the TSU Journals team at Taraba State University, Jalingo, Nigeria.",
+  path: "/contact",
+});
 
 export default async function ContactPage() {
   const { contact, universityUrl, universityName } = resolveSettings(await getSiteSettings());

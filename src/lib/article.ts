@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import { toApa, toBibtex, toRis, type CitationInput } from "@/lib/citation";
 import { licenseInfo } from "@/lib/licenses";
+import { SITE, ogArticle, ogImages } from "@/lib/seo";
 import { siteUrl } from "@/sanity/env";
 import type { ArticleData, JournalChrome } from "@/sanity/lib/types";
 
@@ -80,16 +81,28 @@ export function articleMetadata(article: ArticleData, journal: JournalChrome): M
   };
 
   return {
-    title: `${article.title} | ${journal.shortTitle || journal.title}`,
+    title: { absolute: `${article.title} | ${journal.shortTitle || journal.title}` },
     description,
     alternates: { canonical: path },
     openGraph: {
       type: "article",
+      siteName: SITE.name,
+      locale: SITE.locale,
       title: article.title,
       description,
       url: path,
       publishedTime: article.publishedDate ?? undefined,
+      modifiedTime: article._updatedAt,
       authors,
+      section: article.articleType ?? "Research Article",
+      tags: article.keywords ?? undefined,
+      images: ogImages([ogArticle(journal.slug, article.slug)], article.title),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: article.title,
+      description,
+      images: ogImages([ogArticle(journal.slug, article.slug)], article.title),
     },
     other,
   };

@@ -28,7 +28,7 @@ const ROLE_HEADINGS: Record<string, string> = {
 };
 
 export async function generateMetadata({ params }: { params: JournalParams }) {
-  return journalMetadata(params, "Editorial board");
+  return journalMetadata(params, "Editorial board", "editorial-board");
 }
 
 export default async function EditorialBoardPage({ params }: { params: JournalParams }) {

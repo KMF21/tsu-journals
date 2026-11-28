@@ -8,7 +8,7 @@ import { licenseInfo } from "@/lib/licenses";
 import { getJournalContent } from "@/sanity/lib/data";
 
 export async function generateMetadata({ params }: { params: JournalParams }) {
-  return journalMetadata(params, "Journal policies");
+  return journalMetadata(params, "Journal policies", "policies");
 }
 
 export default async function PoliciesPage({ params }: { params: JournalParams }) {

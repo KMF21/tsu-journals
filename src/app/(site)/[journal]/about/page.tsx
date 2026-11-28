@@ -10,7 +10,7 @@ import { getJournalContent } from "@/sanity/lib/data";
 import { urlFor } from "@/sanity/lib/image";
 
 export async function generateMetadata({ params }: { params: JournalParams }) {
-  return journalMetadata(params, "About the journal");
+  return journalMetadata(params, "About the journal", "about");
 }
 
 export default async function JournalAboutPage({ params }: { params: JournalParams }) {

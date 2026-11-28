@@ -9,7 +9,7 @@ import { journalMetadata, requireJournal, type JournalParams } from "@/lib/journ
 import { getJournalContent } from "@/sanity/lib/data";
 
 export async function generateMetadata({ params }: { params: JournalParams }) {
-  return journalMetadata(params, "Call for papers");
+  return journalMetadata(params, "Call for papers", "call-for-papers");
 }
 
 export default async function CallForPapersPage({ params }: { params: JournalParams }) {

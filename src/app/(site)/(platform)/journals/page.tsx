@@ -7,13 +7,15 @@ import { JournalCover } from "@/components/journal/JournalCover";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { PageTitleBand } from "@/components/ui/PageTitleBand";
 import { journalThemeVars } from "@/lib/color";
+import { pageMeta } from "@/lib/seo";
 import { getJournalsDirectory } from "@/sanity/lib/data";
 import type { DirectoryJournal } from "@/sanity/lib/types";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "All Journals",
-  description: "Browse the peer-reviewed, open-access journals published by the departments of Taraba State University.",
-};
+  description: "Browse the peer-reviewed, open-access journals published by the departments of Taraba State University, Jalingo.",
+  path: "/journals",
+});
 
 function JournalCard({ j }: { j: DirectoryJournal }) {
   const issn = j.issnOnline || j.issnPrint;

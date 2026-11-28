@@ -7,11 +7,14 @@ import { EditorCard } from "@/components/journal/EditorCard";
 import { IssueCard, issueLabel } from "@/components/journal/IssueCard";
 import { JournalCover } from "@/components/journal/JournalCover";
 import { JournalInfoPanel } from "@/components/journal/JournalInfoPanel";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { formatDate } from "@/lib/format";
 import { journalMetadata, requireJournal, type JournalParams } from "@/lib/journal";
 import { licenseInfo } from "@/lib/licenses";
+import { journalJsonLd } from "@/lib/seo";
+import { siteUrl } from "@/sanity/env";
 import { getJournalHome } from "@/sanity/lib/data";
 import { urlFor } from "@/sanity/lib/image";
 
@@ -28,6 +31,7 @@ export default async function JournalHomePage({ params }: { params: JournalParam
 
   return (
     <>
+      <JsonLd data={journalJsonLd(siteUrl, journal)} />
       {/* ---------------------------------------------------------- Banner */}
       <section className="relative isolate overflow-hidden bg-white">
         {home?.bannerImage ? (

@@ -58,6 +58,6 @@ export async function proxy(request: NextRequest) {
 export const config = {
   // Only paths whose first segment could be a journal; platform routes and assets are skipped.
   matcher: [
-    "/((?!_next|studio|api|journals|search|about|contact|journal-not-found|images|sitemap\\.xml|robots\\.txt|icon\\.png|apple-icon\\.png|favicon\\.ico)[^/.]+)(.*)",
+    "/((?!_next|studio|api|journals|search|about|contact|journal-not-found|og(?:/|$)|images|manifest\\.webmanifest|sitemap\\.xml|robots\\.txt|icon\\.png|apple-icon\\.png|favicon\\.ico)[^/.]+)(.*)",
   ],
 };

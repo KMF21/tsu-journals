@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   title: "Search Articles",
   description: "Search articles across all TSU Journals by title, author, keyword or abstract.",
   robots: { index: false, follow: true },
+  alternates: { canonical: "/search" },
 };
 
 type SearchParams = Promise<{ q?: string | string[]; journal?: string | string[]; page?: string | string[] }>;

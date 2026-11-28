@@ -7,6 +7,7 @@ export const RESERVED_SLUGS = [
   "contact",
   "studio",
   "api",
+  "og",
   "p",
   "sitemap.xml",
   "robots.txt",

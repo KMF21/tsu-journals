@@ -9,6 +9,7 @@ import { PageTitleBand } from "@/components/ui/PageTitleBand";
 import { RichText } from "@/components/ui/RichText";
 import { formatDate } from "@/lib/format";
 import { requireJournal } from "@/lib/journal";
+import { cleanTitle, ogJournal, pageMeta } from "@/lib/seo";
 import { PLACEHOLDER, getIssue, getIssueStaticParams, getJournalChrome } from "@/sanity/lib/data";
 
 type IssueParams = Promise<{ journal: string; issue: string }>;
@@ -20,10 +21,13 @@ export async function generateMetadata({ params }: { params: IssueParams }) {
   if (journal === PLACEHOLDER) return {};
   const [chrome, data] = await Promise.all([getJournalChrome(journal), getIssue(journal, issue)]);
   if (!chrome || !data) return {};
-  return {
-    title: `${issueLabel(data)} (${data.year}) | ${chrome.title}`,
-    description: `Table of contents for ${chrome.title}, ${issueLabel(data)}, ${data.year}.`,
-  };
+  const name = cleanTitle(chrome.title);
+  return pageMeta({
+    title: `${issueLabel(data)} (${data.year}) | ${chrome.shortTitle || name}`,
+    description: `Table of contents for ${name}, ${issueLabel(data)} (${[data.period, data.year].filter(Boolean).join(" ")}): ${data.articleCount} open-access ${data.articleCount === 1 ? "article" : "articles"}.`,
+    path: `/${journal}/issues/${issue}`,
+    images: [ogJournal(journal)],
+  });
 }
 
 export default async function IssuePage({ params }: { params: IssueParams }) {

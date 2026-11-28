@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 
 import { CitationBox } from "@/components/article/CitationBox";
 import { CopyLinkButton } from "@/components/article/CopyLinkButton";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { issueLabel } from "@/components/journal/IssueCard";
 import { SocialIcon } from "@/components/site/SocialIcon";
 import { articleJsonLd, articleMetadata, articlePath, citations, formatBytes } from "@/lib/article";
@@ -68,10 +69,7 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd(article, journal)).replace(/</g, "\\u003c") }}
-      />
+      <JsonLd data={articleJsonLd(article, journal)} />
 
       {/* ---------------------------------------------------------- Article header */}
       <header className="bg-white">

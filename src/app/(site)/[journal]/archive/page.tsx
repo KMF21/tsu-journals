@@ -8,7 +8,7 @@ import { getJournalArchive } from "@/sanity/lib/data";
 import type { IssueCardData } from "@/sanity/lib/types";
 
 export async function generateMetadata({ params }: { params: JournalParams }) {
-  return journalMetadata(params, "Archive");
+  return journalMetadata(params, "Archive", "archive");
 }
 
 export default async function ArchivePage({ params }: { params: JournalParams }) {
