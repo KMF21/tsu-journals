@@ -74,7 +74,7 @@ export default async function JournalHomePage({ params }: { params: JournalParam
               {journal.publicationFrequency ? (
                 <li className="rounded-full bg-surface-alt px-3 py-1.5 text-ink">{journal.publicationFrequency}</li>
               ) : null}
-              <li className="rounded-full bg-gold-tint px-3 py-1.5 text-[#8a6500]">Open Access · {license.short}</li>
+              <li className="rounded-full bg-gold-tint px-3 py-1.5 text-gold-ink">Open Access · {license.short}</li>
             </ul>
             <div className="mt-8 flex flex-wrap gap-3">
               {current ? (

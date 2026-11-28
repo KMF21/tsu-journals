@@ -97,6 +97,57 @@ The seed needs an **Editor** token in `.env.local` as `SANITY_API_WRITE_TOKEN` (
 
 Fields marked as recommended show **warnings** (not errors) when empty, so editors can see what a global-standard journal still needs.
 
+## Editor guide (for journal staff)
+
+Everything is managed in **Studio** at `/studio`. Sign in with the Sanity account you were invited with. Changes appear on the website within seconds of clicking **Publish**; there is nothing to deploy.
+
+### Add a new journal
+1. **Journals → Create** (the pencil icon).
+2. **Identity** tab: title, short title (e.g. `JAFR`), click **Generate** for the web address, department, ISSN(s), frequency, and an **accent colour**. Pick one of the preset colours, or any deep colour (white text must stay readable on it).
+3. Upload a **cover** (portrait, about 3:4) and, optionally, a logo and banner image.
+4. **Content & policies** tab: aims and scope, author guidelines (and a template file), peer review, ethics, plagiarism, open access and copyright policies.
+5. **Editorial board** tab: add members in display order and set each person's role. Add the Editor-in-Chief first.
+6. **Contact & submission** tab: the **submission email** is required (it powers the Submit page).
+7. Click **Publish**. The journal appears in the directory and at `/<web address>`.
+
+Yellow **warnings** mean a recommended field is empty (e.g. no ISSN or ethics policy). The journal still publishes, but fill these in to meet international journal standards.
+
+### Add an issue
+1. Open the journal's folder: **Journals → [journal] → Issues → Create**. The journal is pre-filled.
+2. Enter volume, issue number, year, period (e.g. `January–June`) and publication date. Click **Generate** for the web address.
+3. Optionally add an issue cover and an editorial note. **Publish**.
+
+### Add an article
+1. **Journals → [journal] → Articles → Create**. The journal is pre-filled; choose the **issue** (only this journal's issues are listed).
+2. Title (then **Generate** the web address), article type, **authors in paper order** with affiliations (tick the corresponding author; ORCID iDs if available), abstract and 3 to 8 keywords.
+3. Upload the **final PDF** (required).
+4. **Publication details** tab: first and last page, received, accepted and published dates. Leave **DOI** empty until the journal has Crossref membership.
+5. **Publish**. The article appears in its issue, the journal home page, search and Google Scholar-ready metadata.
+
+### Tips
+- **Call for papers**: Content & policies → Call for papers → tick *Show call for papers*. It appears on the journal and platform home pages.
+- **Hide a journal** without deleting it: Identity → Status → *Archived*.
+- **Site-wide settings** (home page photo and text, logo, contact details, announcement banner): **Site settings**.
+- **About page**: Pages → *About TSU Journals*.
+
+## Domain: journals.tsuniversity.edu.ng
+
+1. In Vercel → Project → **Settings → Domains**, add `journals.tsuniversity.edu.ng`. Vercel shows the exact DNS record to create (normally a **CNAME** pointing to `cname.vercel-dns.com`).
+2. Send that record to TSU ICT to add in the university's DNS.
+3. Once it resolves, set `NEXT_PUBLIC_SITE_URL=https://journals.tsuniversity.edu.ng` in Vercel and redeploy (canonical links, sitemap and citations then use the university domain).
+4. Add `https://journals.tsuniversity.edu.ng` to Sanity **CORS origins** (with credentials).
+
+## Notes for maintainers
+
+- **Live updates** in visitors' browsers need the site's origin in Sanity CORS origins. Without it, pages still update on reload.
+- **404s**: `src/proxy.ts` returns a real 404 for unknown journal addresses. Unknown issues or articles inside a real journal render the 404 page with `noindex` (status 200, a Cache Components streaming constraint).
+- **Abstract preview lengths** are set in `ABSTRACT_LIMITS` (`src/lib/format.ts`).
+- Accessibility: audited with axe-core (WCAG 2.1 AA, no violations) and Lighthouse (accessibility 100, SEO 100).
+
+## Phase 2 (planned)
+
+Author accounts and online submission, peer-review workflow, payments (Paystack), automatic acceptance letters and certificates, and Crossref DOI registration. The content model already stores references and an empty DOI field so these plug in without migration.
+
 ## Roadmap
 
 - [x] Milestone 1: scaffold, embedded Studio, Live Content API, design tokens
@@ -104,5 +155,5 @@ Fields marked as recommended show **warnings** (not errors) when empty, so edito
 - [x] Milestone 3: design system and platform pages
 - [x] Milestone 4: journal pages with per-journal theming
 - [x] Milestone 5: article pages, same-domain PDFs, Google Scholar metadata, sitemap
-- [ ] Milestone 6: search, accessibility and performance polish
-- [ ] Milestone 7: seed data, editor guide, deployment notes
+- [x] Milestone 6: search, accessibility and performance polish
+- [x] Milestone 7: seed data, editor guide, deployment notes

@@ -13,6 +13,7 @@ export const RESERVED_SLUGS = [
   "icon.png",
   "apple-icon.png",
   "_next",
+  "journal-not-found",
 ];
 
 export const LICENSES = [

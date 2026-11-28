@@ -18,7 +18,7 @@ export function ArticleListItem({ article, journalSlug }: { article: ArticleList
     <article className="border-b border-line py-6 last:border-b-0">
       <div className="mb-2 flex flex-wrap items-center gap-2 text-xs font-semibold">
         <span className="rounded-full bg-accent-tint px-3 py-1 text-accent">{article.articleType || "Research Article"}</span>
-        <span className="rounded-full bg-gold-tint px-3 py-1 text-[#8a6500]">Open Access</span>
+        <span className="rounded-full bg-gold-tint px-3 py-1 text-gold-ink">Open Access</span>
         {pages ? <span className="text-muted">{pages}</span> : null}
       </div>
       <h3 className="font-serif text-xl leading-snug font-semibold">

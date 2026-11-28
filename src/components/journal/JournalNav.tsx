@@ -62,8 +62,8 @@ export function JournalNav({
                   aria-current={active ? "page" : undefined}
                   className={`relative block px-3 py-3.5 text-[0.93rem] font-medium transition after:absolute after:inset-x-3 after:bottom-1.5 after:h-0.5 after:rounded-full after:bg-current after:transition-transform ${
                     active
-                      ? "opacity-100 after:scale-x-100"
-                      : "opacity-80 after:scale-x-0 hover:opacity-100 hover:after:scale-x-100"
+                      ? "font-semibold after:scale-x-100"
+                      : "after:scale-x-0 hover:after:scale-x-100"
                   }`}
                 >
                   {item.label}
@@ -84,7 +84,7 @@ export function JournalNav({
       <div className="flex items-center justify-between py-2 lg:hidden">
         <Link
           href={cta.href}
-          className="rounded-full bg-white/15 px-5 py-2 text-sm font-semibold"
+          className="rounded-full bg-black/25 px-5 py-2 text-sm font-semibold"
         >
           {cta.label}
         </Link>

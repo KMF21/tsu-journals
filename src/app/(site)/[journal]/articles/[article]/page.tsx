@@ -102,7 +102,7 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
 
           <div className="mb-4 flex flex-wrap gap-2 text-xs font-semibold">
             <span className="rounded-full bg-accent-tint px-3 py-1.5 text-accent">{article.articleType || "Research Article"}</span>
-            <span className="rounded-full bg-gold-tint px-3 py-1.5 text-[#8a6500]">Open Access</span>
+            <span className="rounded-full bg-gold-tint px-3 py-1.5 text-gold-ink">Open Access</span>
             <a
               href={license.url}
               target="_blank"
@@ -200,7 +200,7 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
                 className="inline-flex items-center gap-2 rounded-full border-2 border-accent px-7 py-2.5 font-semibold text-accent transition hover:bg-accent hover:text-accent-fg"
               >
                 <Download className="size-5" aria-hidden /> Download PDF
-                {article.pdf.size ? <span className="text-sm font-normal opacity-80">({formatBytes(article.pdf.size)})</span> : null}
+                {article.pdf.size ? <span className="text-sm font-normal">({formatBytes(article.pdf.size)})</span> : null}
               </a>
             </div>
           ) : null}

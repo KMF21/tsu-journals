@@ -20,7 +20,7 @@ export default function NotFound() {
         <span className="mb-6 flex size-20 items-center justify-center rounded-full bg-white text-primary shadow-(--shadow-soft)">
           <Compass className="size-9" aria-hidden />
         </span>
-        <p className="text-sm font-semibold tracking-[0.18em] text-gold uppercase">Error 404</p>
+        <p className="text-sm font-semibold tracking-[0.18em] text-gold-ink uppercase">Error 404</p>
         <h1 className="mt-2 text-4xl md:text-5xl">Page not found</h1>
         <p className="mt-4 max-w-md text-lg">
           The page you are looking for doesn&apos;t exist or has moved. Try the journals directory or search.

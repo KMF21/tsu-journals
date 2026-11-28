@@ -27,7 +27,7 @@ export function SiteHeader({ settings }: { settings: ResolvedSettings }) {
       ) : null}
 
       <div className="container-page flex h-[76px] items-center justify-between gap-6">
-        <Link href="/" className="flex items-center gap-3" aria-label={`${settings.platformName} home`}>
+        <Link href="/" className="flex items-center gap-3">
           <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-white p-0.5 shadow-sm">
             <UniversityLogo logo={settings.universityLogo} size={44} priority decorative />
           </span>

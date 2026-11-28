@@ -11,10 +11,11 @@
   --primary-tint: #eef2ff;
   --gold: #d4a017;
   --gold-tint: #fdf6e3;
+  --gold-ink: #8a6500; /* gold for text on light backgrounds (AA) */
 
   --ink: #0f1b3d;
   --body: #475569;
-  --muted: #64748b;
+  --muted: #556275;
   --line: #e2e8f0;
   --surface: #ffffff;
   --surface-alt: #f7f9fc;
@@ -39,6 +40,7 @@
   --color-primary-tint: var(--primary-tint);
   --color-gold: var(--gold);
   --color-gold-tint: var(--gold-tint);
+  --color-gold-ink: var(--gold-ink);
   --color-ink: var(--ink);
   --color-body: var(--body);
   --color-muted: var(--muted);

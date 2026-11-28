@@ -31,7 +31,7 @@ export function LatestArticles({ articles }: { articles: ArticleSummary[] }) {
                         {a.journal?.shortTitle || a.journal?.title}
                       </span>
                       {a.issue?.volume ? (
-                        <span className="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold">
+                        <span className="rounded-full bg-black/25 px-3 py-1 text-xs font-semibold">
                           Vol {a.issue.volume} · Issue {a.issue.issueNumber}
                         </span>
                       ) : null}
@@ -41,7 +41,7 @@ export function LatestArticles({ articles }: { articles: ArticleSummary[] }) {
                         <span className="rounded-full bg-primary-tint px-3 py-1 text-xs font-semibold text-primary">
                           {a.articleType || "Research Article"}
                         </span>
-                        <span className="rounded-full bg-gold-tint px-3 py-1 text-xs font-semibold text-[#8a6500]">
+                        <span className="rounded-full bg-gold-tint px-3 py-1 text-xs font-semibold text-gold-ink">
                           Open Access
                         </span>
                       </div>

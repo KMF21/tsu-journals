@@ -32,18 +32,16 @@ export function JournalHeader({ journal }: { journal: JournalChrome }) {
       <span aria-hidden className="absolute -top-24 -right-20 -z-10 size-80 rounded-full bg-white/[0.07]" />
       <div className="container-page">
         <div className="flex items-center gap-4 border-b border-current/15 py-5 md:gap-5">
-          <Link href={base} aria-label={`${journal.title} home`}>
-            <JournalMark logo={journal.logo} label={journal.shortTitle || journal.title} size={60} />
-          </Link>
+          <JournalMark logo={journal.logo} label={journal.shortTitle || journal.title} size={60} />
           <div className="min-w-0">
-            <p className="text-xs font-semibold tracking-[0.16em] uppercase opacity-80">
+            <p className="text-xs font-semibold tracking-[0.16em] uppercase">
               {journal.shortTitle}
               {journal.department ? ` · ${journal.department}` : ""}
             </p>
             <Link href={base} className="block">
               <span className="block font-heading text-xl leading-tight font-bold md:text-2xl">{journal.title}</span>
             </Link>
-            {issn.length ? <p className="mt-1 text-xs opacity-75">{issn.join("  ·  ")}</p> : null}
+            {issn.length ? <p className="mt-1 text-xs">{issn.join("  ·  ")}</p> : null}
           </div>
         </div>
         <JournalNav
