@@ -152,6 +152,10 @@
               },
               {
                 "type": "string",
+                "value": "Secretary"
+              },
+              {
+                "type": "string",
                 "value": "Associate Editor"
               },
               {

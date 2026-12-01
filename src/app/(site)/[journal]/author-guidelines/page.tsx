@@ -13,6 +13,7 @@ export async function generateMetadata({ params }: { params: JournalParams }) {
 export default async function AuthorGuidelinesPage({ params }: { params: JournalParams }) {
   const journal = await requireJournal(params);
   const content = await getJournalContent(journal.slug);
+  const isGuide = /\.pdf$/i.test(content?.templateName ?? "");
 
   return (
     <>
@@ -32,13 +33,17 @@ export default async function AuthorGuidelinesPage({ params }: { params: Journal
         <aside className="space-y-6">
           {content?.templateUrl ? (
             <div className="rounded-(--radius-card) bg-white p-6 shadow-(--shadow-soft)">
-              <h2 className="text-lg">Manuscript template</h2>
-              <p className="mt-2 text-sm">Prepare your manuscript using the journal&apos;s template.</p>
+              <h2 className="text-lg">{isGuide ? "Author\u2019s guide" : "Manuscript template"}</h2>
+              <p className="mt-2 text-sm">
+                {isGuide
+                  ? "Download the journal\u2019s author guide (PDF)."
+                  : "Prepare your manuscript using the journal\u2019s template."}
+              </p>
               <a
                 href={`${content.templateUrl}?dl=${encodeURIComponent(content.templateName ?? "manuscript-template")}`}
                 className="mt-4 inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-accent-fg hover:bg-accent-strong"
               >
-                <FileDown className="size-4" aria-hidden /> Download template
+                <FileDown className="size-4" aria-hidden /> {isGuide ? "Download guide" : "Download template"}
               </a>
             </div>
           ) : null}

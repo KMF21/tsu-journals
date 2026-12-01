@@ -29,6 +29,7 @@ export const FREQUENCIES = ["Annual", "Biannual", "Quarterly", "Bimonthly", "Mon
 export const BOARD_ROLES = [
   "Editor-in-Chief",
   "Managing Editor",
+  "Secretary",
   "Associate Editor",
   "Section Editor",
   "Editorial Board Member",

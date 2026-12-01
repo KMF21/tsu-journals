@@ -10,6 +10,7 @@ import type { BoardMemberData } from "@/sanity/lib/types";
 const ROLE_ORDER = [
   "Editor-in-Chief",
   "Managing Editor",
+  "Secretary",
   "Associate Editor",
   "Section Editor",
   "Editorial Board Member",
@@ -20,6 +21,7 @@ const ROLE_ORDER = [
 const ROLE_HEADINGS: Record<string, string> = {
   "Editor-in-Chief": "Editor-in-Chief",
   "Managing Editor": "Managing Editors",
+  Secretary: "Secretary",
   "Associate Editor": "Associate Editors",
   "Section Editor": "Section Editors",
   "Editorial Board Member": "Editorial Board",

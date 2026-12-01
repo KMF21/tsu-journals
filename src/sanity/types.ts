@@ -38,6 +38,7 @@ export type BoardMember = {
   role?:
     | "Editor-in-Chief"
     | "Managing Editor"
+    | "Secretary"
     | "Associate Editor"
     | "Section Editor"
     | "Editorial Board Member"
@@ -936,6 +937,7 @@ export type JOURNAL_CONTENT_QUERY_RESULT = {
       | "Editorial Assistant"
       | "Editorial Board Member"
       | "Managing Editor"
+      | "Secretary"
       | "Section Editor"
       | null;
     affiliation: string | null;
