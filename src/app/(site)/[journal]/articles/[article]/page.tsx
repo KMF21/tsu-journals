@@ -1,5 +1,6 @@
 import { CalendarDays, ChevronRight, Download, ExternalLink, FileText, Mail } from "lucide-react";
 import Link from "next/link";
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 
 import { CitationBox } from "@/components/article/CitationBox";
@@ -115,20 +116,22 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
           <h1 className="max-w-4xl font-serif text-[1.4rem] leading-snug font-semibold sm:text-3xl sm:leading-tight md:text-[2.5rem]">{article.title}</h1>
 
           {authors.length ? (
-            <p className="mt-4 max-w-4xl text-base text-ink md:mt-5 md:text-lg">
+            <p className="mt-4 max-w-4xl text-base [overflow-wrap:anywhere] text-ink md:mt-5 md:text-lg">
               {authors.map((a, i) => (
-                <span key={a._key} className="whitespace-nowrap">
-                  {a.name}
-                  {affiliations.length > 1 && affIndex(a.affiliation) ? <sup className="ml-0.5 text-accent">{affIndex(a.affiliation)}</sup> : null}
-                  {a.isCorresponding ? <Mail className="ml-1 inline size-4 align-[-2px] text-accent" aria-label="Corresponding author" /> : null}
-                  {a.orcid ? <OrcidLink orcid={a.orcid} /> : null}
+                <Fragment key={a._key}>
+                  <span className="whitespace-nowrap">
+                    {a.name}
+                    {affiliations.length > 1 && affIndex(a.affiliation) ? <sup className="ml-0.5 text-accent">{affIndex(a.affiliation)}</sup> : null}
+                    {a.isCorresponding ? <Mail className="ml-1 inline size-4 align-[-2px] text-accent" aria-label="Corresponding author" /> : null}
+                    {a.orcid ? <OrcidLink orcid={a.orcid} /> : null}
+                  </span>
                   {i < authors.length - 1 ? ", " : ""}
-                </span>
+                </Fragment>
               ))}
             </p>
           ) : null}
           {affiliations.length ? (
-            <ol className="mt-3 space-y-1 text-sm text-muted">
+            <ol className="mt-3 space-y-1 text-sm [overflow-wrap:anywhere] text-muted">
               {affiliations.map((aff, i) => (
                 <li key={aff}>
                   {affiliations.length > 1 ? <sup className="mr-1 text-accent">{i + 1}</sup> : null}
@@ -138,7 +141,7 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
             </ol>
           ) : null}
           {corresponding?.email ? (
-            <p className="mt-2 text-sm text-muted">
+            <p className="mt-2 text-sm [overflow-wrap:anywhere] text-muted">
               <Mail className="mr-1 inline size-3.5 align-[-2px]" aria-hidden />
               Correspondence:{" "}
               <a href={`mailto:${corresponding.email}`} className="text-accent hover:underline">
