@@ -31,17 +31,26 @@ export function JournalHeader({ journal }: { journal: JournalChrome }) {
     <header className="relative isolate overflow-hidden bg-accent text-accent-fg">
       <span aria-hidden className="absolute -top-24 -right-20 -z-10 size-80 rounded-full bg-white/[0.07]" />
       <div className="container-page">
-        <div className="flex items-center gap-4 border-b border-current/15 py-5 md:gap-5">
+        <div className="flex items-center gap-4 border-b border-current/15 py-4 sm:py-5 md:gap-5">
           <JournalMark logo={journal.logo} label={journal.shortTitle || journal.title} size={60} />
           <div className="min-w-0">
             <p className="text-xs font-semibold tracking-[0.16em] uppercase">
               {journal.shortTitle}
-              {journal.department ? ` · ${journal.department}` : ""}
+              {journal.department ? <span className="hidden sm:inline"> · {journal.department}</span> : null}
             </p>
             <Link href={base} className="block">
-              <span className="block font-heading text-xl leading-tight font-bold md:text-2xl">{journal.title}</span>
+              <span className="block font-heading text-lg leading-tight font-bold sm:text-xl md:text-2xl">{journal.title}</span>
             </Link>
-            {issn.length ? <p className="mt-1 text-xs">{issn.join("  ·  ")}</p> : null}
+            {issn.length ? (
+              <p className="mt-1 flex flex-wrap gap-x-2 text-[0.7rem] sm:text-xs">
+                {issn.map((x, i) => (
+                  <span key={x} className="whitespace-nowrap">
+                    {i ? <span aria-hidden className="mr-2">·</span> : null}
+                    {x}
+                  </span>
+                ))}
+              </p>
+            ) : null}
           </div>
         </div>
         <JournalNav

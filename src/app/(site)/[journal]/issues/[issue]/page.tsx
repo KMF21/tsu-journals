@@ -94,7 +94,7 @@ export default async function IssuePage({ params }: { params: IssueParams }) {
           ) : null}
 
           <section aria-labelledby="toc-heading">
-            <h2 id="toc-heading" className="mb-4 text-2xl">
+            <h2 id="toc-heading" className="mb-4 text-xl sm:text-2xl">
               Table of contents
             </h2>
             {issue.articles?.length ? (

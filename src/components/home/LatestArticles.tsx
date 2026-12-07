@@ -45,7 +45,7 @@ export function LatestArticles({ articles }: { articles: ArticleSummary[] }) {
                           Open Access
                         </span>
                       </div>
-                      <h3 className="font-serif text-xl leading-snug font-semibold">
+                      <h3 className="font-serif text-lg leading-snug font-semibold sm:text-xl">
                         <Link href={href} className="after:absolute after:inset-0 hover:text-primary">
                           {a.title}
                         </Link>

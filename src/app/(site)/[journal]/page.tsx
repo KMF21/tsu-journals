@@ -64,9 +64,9 @@ export default async function JournalHomePage({ params }: { params: JournalParam
             {journal.tagline ? (
               <p className="mb-3 text-sm font-semibold tracking-[0.16em] text-accent uppercase">{journal.tagline}</p>
             ) : null}
-            <h1 className="text-3xl leading-tight md:text-[2.6rem]">{journal.title}</h1>
+            <h1 className="text-[1.7rem] leading-tight sm:text-3xl md:text-[2.6rem]">{journal.title}</h1>
             {journal.description ? (
-              <p className="mt-4 max-w-2xl font-serif text-lg leading-relaxed">{journal.description}</p>
+              <p className="mt-4 max-w-2xl font-serif text-base leading-relaxed sm:text-lg">{journal.description}</p>
             ) : null}
             <ul className="mt-6 flex flex-wrap gap-2 text-xs font-semibold">
               {journal.issnPrint ? (
@@ -104,7 +104,7 @@ export default async function JournalHomePage({ params }: { params: JournalParam
             <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
               <div>
                 <p className="text-sm font-semibold tracking-[0.16em] text-accent uppercase">Current issue</p>
-                <h2 id="current-heading" className="mt-1 text-2xl md:text-3xl">
+                <h2 id="current-heading" className="mt-1 text-xl sm:text-2xl md:text-3xl">
                   {current ? issueLabel(current) : "First issue coming soon"}
                 </h2>
                 {current ? (
@@ -144,7 +144,7 @@ export default async function JournalHomePage({ params }: { params: JournalParam
           {home?.recentIssues?.length ? (
             <section aria-labelledby="recent-heading">
               <div className="mb-6 flex items-end justify-between gap-3">
-                <h2 id="recent-heading" className="text-2xl">
+                <h2 id="recent-heading" className="text-xl sm:text-2xl">
                   Recent issues
                 </h2>
                 <Link href={`${base}/archive`} className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline">

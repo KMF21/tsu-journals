@@ -62,13 +62,13 @@ export default async function PoliciesPage({ params }: { params: JournalParams }
           ) : null}
           {sections.map((s) => (
             <section key={s.id} id={s.id} className="scroll-mt-6 rounded-(--radius-card) bg-white p-7 shadow-(--shadow-soft) md:p-10">
-              <h2 className="mb-5 text-2xl">{s.title}</h2>
+              <h2 className="mb-5 text-xl sm:text-2xl">{s.title}</h2>
               <RichText value={s.value} />
             </section>
           ))}
           <section id="licence" className="scroll-mt-6 rounded-(--radius-card) bg-white p-7 shadow-(--shadow-soft) md:p-10">
-            <h2 className="mb-4 text-2xl">Licence</h2>
-            <p className="font-serif text-[1.075rem] leading-[1.8]">
+            <h2 className="mb-4 text-xl sm:text-2xl">Licence</h2>
+            <p className="font-serif text-base leading-[1.8] sm:text-[1.075rem]">
               Articles in {journal.title} are published open access under the{" "}
               <a href={license.url} target="_blank" rel="noopener noreferrer" className="font-medium text-accent underline underline-offset-4">
                 {license.name} ({license.short})

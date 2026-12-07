@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 
 import { CitationBox } from "@/components/article/CitationBox";
 import { CopyLinkButton } from "@/components/article/CopyLinkButton";
+import { ExpandableText } from "@/components/article/ExpandableText";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { issueLabel } from "@/components/journal/IssueCard";
 import { SocialIcon } from "@/components/site/SocialIcon";
@@ -98,7 +99,7 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
             </ol>
           </nav>
 
-          <div className="mb-4 flex flex-wrap gap-2 text-xs font-semibold">
+          <div className="mb-3 flex flex-wrap gap-2 text-xs font-semibold md:mb-4">
             <span className="rounded-full bg-accent-tint px-3 py-1.5 text-accent">{article.articleType || "Research Article"}</span>
             <span className="rounded-full bg-gold-tint px-3 py-1.5 text-gold-ink">Open Access</span>
             <a
@@ -111,10 +112,10 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
             </a>
           </div>
 
-          <h1 className="max-w-4xl font-serif text-3xl leading-tight font-semibold md:text-[2.5rem]">{article.title}</h1>
+          <h1 className="max-w-4xl font-serif text-[1.4rem] leading-snug font-semibold sm:text-3xl sm:leading-tight md:text-[2.5rem]">{article.title}</h1>
 
           {authors.length ? (
-            <p className="mt-5 max-w-4xl text-lg text-ink">
+            <p className="mt-4 max-w-4xl text-base text-ink md:mt-5 md:text-lg">
               {authors.map((a, i) => (
                 <span key={a._key} className="whitespace-nowrap">
                   {a.name}
@@ -146,7 +147,7 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
             </p>
           ) : null}
 
-          <dl className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+          <dl className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm md:mt-6">
             <div className="flex gap-1.5">
               <dt className="text-muted">Journal:</dt>
               <dd className="font-medium text-ink">{journal.title}</dd>
@@ -184,18 +185,18 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
           </dl>
 
           {article.pdf?.url ? (
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-6 flex flex-wrap gap-3 md:mt-8">
               <a
                 href={`${path}/pdf`}
                 target="_blank"
                 rel="noopener"
-                className="inline-flex items-center gap-2 rounded-full bg-accent px-7 py-3 font-semibold text-accent-fg shadow-(--shadow-soft) transition hover:-translate-y-0.5 hover:bg-accent-strong"
+                className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-semibold sm:px-7 sm:py-3 text-accent-fg shadow-(--shadow-soft) transition hover:-translate-y-0.5 hover:bg-accent-strong"
               >
                 <FileText className="size-5" aria-hidden /> View PDF
               </a>
               <a
                 href={`${path}/pdf?download=1`}
-                className="inline-flex items-center gap-2 rounded-full border-2 border-accent px-7 py-2.5 font-semibold text-accent transition hover:bg-accent hover:text-accent-fg"
+                className="inline-flex items-center gap-2 rounded-full border-2 border-accent px-5 py-2 font-semibold sm:px-7 sm:py-2.5 text-accent transition hover:bg-accent hover:text-accent-fg"
               >
                 <Download className="size-5" aria-hidden /> Download PDF
                 {article.pdf.size ? <span className="text-sm font-normal">({formatBytes(article.pdf.size)})</span> : null}
@@ -206,14 +207,14 @@ export default async function ArticlePage({ params }: { params: ArticleParams })
       </header>
 
       {/* ---------------------------------------------------------- Body */}
-      <div className="container-page grid gap-8 py-12 lg:grid-cols-[1fr_320px]">
+      <div className="container-page grid gap-6 py-8 md:gap-8 md:py-12 lg:grid-cols-[1fr_320px]">
         <div className="min-w-0 space-y-6">
           {article.abstract ? (
-            <section aria-labelledby="abstract-heading" className="rounded-(--radius-card) bg-white p-6 shadow-(--shadow-soft) md:p-8">
+            <section aria-labelledby="abstract-heading" className="rounded-(--radius-card) bg-white p-5 shadow-(--shadow-soft) md:p-8">
               <h2 id="abstract-heading" className="mb-4 text-xl">
                 Abstract
               </h2>
-              <p className="font-serif text-[1.1rem] leading-[1.85] text-ink">{article.abstract}</p>
+              <ExpandableText text={article.abstract} />
               {article.keywords?.length ? (
                 <div className="mt-6 border-t border-line pt-5">
                   <h3 className="mb-3 text-sm font-semibold tracking-wider text-muted uppercase">Keywords</h3>

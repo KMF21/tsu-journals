@@ -54,15 +54,15 @@ export function Hero({ settings, stats }: { settings: ResolvedSettings; stats: H
             {hero.eyebrow}
           </p>
 
-          <h1 className="text-[2.35rem] leading-[1.12] sm:text-5xl lg:text-[3.4rem]">{hero.headline}</h1>
+          <h1 className="text-[1.9rem] leading-[1.15] sm:text-5xl sm:leading-[1.12] lg:text-[3.4rem]">{hero.headline}</h1>
 
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-body">{hero.subheadline}</p>
+          <p className="mt-5 max-w-xl text-base leading-relaxed sm:mt-6 sm:text-lg text-body">{hero.subheadline}</p>
 
           <dl className="mt-9 grid max-w-lg grid-cols-3 gap-6">
             {heroStats(stats).map((s) => (
               <div key={s.label} className="flex flex-col">
                 <dt className="mt-1 text-sm font-medium text-muted">{s.label}</dt>
-                <dd className="order-first font-heading text-3xl font-bold text-primary md:text-4xl">{s.value}</dd>
+                <dd className="order-first font-heading text-2xl font-bold text-primary sm:text-3xl md:text-4xl">{s.value}</dd>
               </div>
             ))}
           </dl>

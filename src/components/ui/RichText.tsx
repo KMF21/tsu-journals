@@ -9,8 +9,8 @@ type Value = ComponentProps<typeof PortableText>["value"];
 const components: PortableTextComponents = {
   block: {
     normal: ({ children }) => <p className="my-4 leading-[1.8]">{children}</p>,
-    h2: ({ children }) => <h2 className="mt-10 mb-4 text-2xl">{children}</h2>,
-    h3: ({ children }) => <h3 className="mt-8 mb-3 text-xl">{children}</h3>,
+    h2: ({ children }) => <h2 className="mt-8 mb-3 text-xl sm:mt-10 sm:mb-4 sm:text-2xl">{children}</h2>,
+    h3: ({ children }) => <h3 className="mt-6 mb-2 text-lg sm:mt-8 sm:mb-3 sm:text-xl">{children}</h3>,
     h4: ({ children }) => <h4 className="mt-6 mb-2 text-lg">{children}</h4>,
     blockquote: ({ children }) => (
       <blockquote className="my-6 border-l-4 border-accent bg-accent-tint px-6 py-4 italic text-ink">
@@ -73,7 +73,7 @@ const components: PortableTextComponents = {
 export function RichText({ value, className = "" }: { value?: Value | null; className?: string }) {
   if (!value || (Array.isArray(value) && value.length === 0)) return null;
   return (
-    <div className={`font-serif text-[1.075rem] text-body [&>*:first-child]:mt-0 ${className}`}>
+    <div className={`font-serif text-base text-body sm:text-[1.075rem] [&>*:first-child]:mt-0 ${className}`}>
       <PortableText value={value} components={components} />
     </div>
   );

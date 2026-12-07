@@ -11,7 +11,7 @@ export function CallsForPapers({ calls }: { calls: CallForPapersSummary[] }) {
   return (
     <section aria-labelledby="cfp-heading" className="pb-20 md:pb-24">
       <div className="container-page">
-        <h2 id="cfp-heading" className="mb-6 flex items-center gap-3 text-2xl">
+        <h2 id="cfp-heading" className="mb-6 flex items-center gap-3 text-xl sm:text-2xl">
           <Megaphone className="size-6 text-gold" aria-hidden /> Calls for Papers
         </h2>
         <ul className="grid gap-5 md:grid-cols-3">

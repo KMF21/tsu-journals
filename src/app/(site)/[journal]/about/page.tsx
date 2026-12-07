@@ -27,7 +27,7 @@ export default async function JournalAboutPage({ params }: { params: JournalPara
       <div className="container-page grid gap-10 py-14 lg:grid-cols-[1fr_340px]">
         <div className="min-w-0 space-y-8">
           <section className="rounded-(--radius-card) bg-white p-7 shadow-(--shadow-soft) md:p-10">
-            <h2 className="mb-6 text-2xl">Aims and Scope</h2>
+            <h2 className="mb-6 text-xl sm:text-2xl">Aims and Scope</h2>
             {content?.aimsAndScope?.length ? (
               <RichText value={content.aimsAndScope} />
             ) : (
@@ -37,7 +37,7 @@ export default async function JournalAboutPage({ params }: { params: JournalPara
 
           {content?.indexing?.length ? (
             <section className="rounded-(--radius-card) bg-white p-7 shadow-(--shadow-soft) md:p-10">
-              <h2 className="mb-6 text-2xl">Indexing &amp; Abstracting</h2>
+              <h2 className="mb-6 text-xl sm:text-2xl">Indexing &amp; Abstracting</h2>
               <ul className="grid gap-4 sm:grid-cols-2 md:grid-cols-3">
                 {content.indexing.map((ix) => (
                   <li key={ix._key}>

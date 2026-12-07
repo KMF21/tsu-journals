@@ -22,8 +22,8 @@ export function PageTitleBand({
     <section className={tone === "journal" ? "bg-accent-tint" : "bg-[#f3f7ff]"}>
       <div className="container-page flex flex-col gap-3 py-10 md:flex-row md:items-end md:justify-between md:py-12">
         <div>
-          <h1 className="text-3xl md:text-4xl">{title}</h1>
-          {intro ? <p className="mt-3 max-w-2xl text-lg">{intro}</p> : null}
+          <h1 className="text-[1.7rem] leading-tight sm:text-3xl md:text-4xl">{title}</h1>
+          {intro ? <p className="mt-3 max-w-2xl text-base sm:text-lg">{intro}</p> : null}
         </div>
         <nav aria-label="Breadcrumb" className="shrink-0">
           <ol className="flex flex-wrap items-center gap-1.5 text-sm">

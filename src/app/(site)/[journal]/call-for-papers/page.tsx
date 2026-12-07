@@ -31,7 +31,7 @@ export default async function CallForPapersPage({ params }: { params: JournalPar
               <p className="flex items-center gap-2 text-sm font-semibold tracking-wider uppercase opacity-90">
                 <Megaphone className="size-4" aria-hidden /> Now accepting submissions
               </p>
-              <h2 className="mt-2 text-2xl text-inherit md:text-3xl">{cfp.title || `Call for papers: ${journal.title}`}</h2>
+              <h2 className="mt-2 text-xl text-inherit sm:text-2xl md:text-3xl">{cfp.title || `Call for papers: ${journal.title}`}</h2>
               {cfp.deadline ? (
                 <p className="mt-3 flex items-center gap-2 opacity-90">
                   <CalendarDays className="size-5" aria-hidden /> Submission deadline: {formatDate(cfp.deadline)}

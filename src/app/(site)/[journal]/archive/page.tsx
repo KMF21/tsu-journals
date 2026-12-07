@@ -34,7 +34,7 @@ export default async function ArchivePage({ params }: { params: JournalParams })
         {years.length ? (
           years.map((year) => (
             <section key={year} aria-labelledby={`year-${year}`}>
-              <h2 id={`year-${year}`} className="mb-6 flex items-center gap-4 text-2xl">
+              <h2 id={`year-${year}`} className="mb-6 flex items-center gap-4 text-xl sm:text-2xl">
                 {year || "Undated"}
                 <span aria-hidden className="h-px flex-1 bg-line" />
               </h2>

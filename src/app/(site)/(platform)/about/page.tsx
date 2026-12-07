@@ -33,7 +33,7 @@ export default async function AboutPage() {
           {page?.body?.length ? (
             <RichText value={page.body} />
           ) : (
-            <div className="space-y-4 font-serif text-[1.075rem] leading-[1.8]">
+            <div className="space-y-4 font-serif text-base leading-[1.8] sm:text-[1.075rem]">
               <p>
                 TSU Journals is the open-access publishing platform for the departmental journals of{" "}
                 {resolved.universityName}. It gives every department a professional, credible home for its journal,

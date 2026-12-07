@@ -21,7 +21,7 @@ export function ArticleListItem({ article, journalSlug }: { article: ArticleList
         <span className="rounded-full bg-gold-tint px-3 py-1 text-gold-ink">Open Access</span>
         {pages ? <span className="text-muted">{pages}</span> : null}
       </div>
-      <h3 className="font-serif text-xl leading-snug font-semibold">
+      <h3 className="font-serif text-lg leading-snug font-semibold sm:text-xl">
         <Link href={href} className="hover:text-accent">
           {article.title}
         </Link>

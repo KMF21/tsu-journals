@@ -110,7 +110,7 @@ async function SearchResults({ searchParams }: { searchParams: SearchParams }) {
                   {r.journal?.shortTitle || r.journal?.title}
                   {r.issue?.volume ? ` · Vol ${r.issue.volume}(${r.issue.issueNumber}) ${r.issue.year ?? ""}` : ""}
                 </p>
-                <h2 className="mt-1 font-serif text-xl leading-snug font-semibold">
+                <h2 className="mt-1 font-serif text-lg leading-snug font-semibold sm:text-xl">
                   <Link href={`/${r.journal?.slug}/articles/${r.slug}`} className="hover:text-primary">
                     {r.title}
                   </Link>

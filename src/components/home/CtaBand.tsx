@@ -7,10 +7,10 @@ export function CtaBand() {
         <div className="relative isolate overflow-hidden rounded-3xl bg-primary px-8 py-14 text-center md:px-16">
           <span aria-hidden className="absolute -top-20 -right-16 -z-10 size-72 rounded-full bg-white/[0.06]" />
           <span aria-hidden className="absolute -bottom-24 -left-10 -z-10 size-64 rounded-full bg-gold/[0.12]" />
-          <h2 className="mx-auto max-w-2xl text-3xl text-white md:text-4xl">
+          <h2 className="mx-auto max-w-2xl text-2xl text-white sm:text-3xl md:text-4xl">
             Is your department ready to publish its journal?
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-lg text-white/80">
+          <p className="mx-auto mt-4 max-w-2xl text-base sm:text-lg text-white/80">
             Bring your departmental journal onto TSU Journals and give your authors a credible, open-access home for
             their research.
           </p>

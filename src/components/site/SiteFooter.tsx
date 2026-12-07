@@ -25,7 +25,7 @@ export function SiteFooter({ settings, journals }: { settings: ResolvedSettings;
             <span className="flex size-12 items-center justify-center rounded-full bg-white p-0.5">
               <UniversityLogo logo={settings.universityLogo} size={44} decorative />
             </span>
-            <span className="font-heading text-2xl font-bold text-white">{settings.platformName}</span>
+            <span className="font-heading text-xl font-bold text-white sm:text-2xl">{settings.platformName}</span>
           </Link>
           <p className="max-w-sm leading-relaxed">{settings.footerText}</p>
           {settings.social.length ? (

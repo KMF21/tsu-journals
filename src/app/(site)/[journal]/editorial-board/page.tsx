@@ -59,7 +59,7 @@ export default async function EditorialBoardPage({ params }: { params: JournalPa
             const featured = role === "Editor-in-Chief";
             return (
               <section key={role} aria-labelledby={`role-${role}`}>
-                <h2 id={`role-${role}`} className="mb-6 flex items-center gap-3 text-2xl">
+                <h2 id={`role-${role}`} className="mb-6 flex items-center gap-3 text-xl sm:text-2xl">
                   <span aria-hidden className="h-6 w-1 rounded-full bg-accent" />
                   {ROLE_HEADINGS[role]}
                 </h2>
