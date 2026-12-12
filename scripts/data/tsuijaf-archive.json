@@ -61,128 +61,12 @@
     "publishedAt": "2022-09-30",
     "articles": [
       {
-        "driveId": "1FFNcgTwsEHfQYWuXeNUrWuHezUanl1Nr",
-        "slug": "implementation-balanced-score-card-case-study-philips-electronics",
-        "title": "Implementation of Balanced Score Card a Case Study of Philips Electronics",
-        "authors": [
-          {
-            "name": "Aliyu Shehu Usman& Salim Danjifari",
-            "email": "usmanaliyu53@gmail.com"
-          }
-        ],
-        "abstract": "Performance measurements in accounting and finance literature are dated from time immemorial. The measurement parameters have changed due to the dynamics of modern-day business organizations and how they are structured. It is imperative to devise robust performance measurement metrics to collectively measure organizational performance. The balanced scorecard was designed to address the shortfall of previous performance measurement techniques. This study examines the implementation of a balanced scorecard in Philip electronics to provide a better understanding of the concept in practical terms. The study recommends the use of these measurement metrics in both public and private settings in Nigeria.",
-        "keywords": [
-          "Balanced score card",
-          "Performance",
-          "Philips electronics"
-        ],
-        "firstPage": 1,
-        "lastPage": 15,
-        "pages": 15,
-        "warnings": [
-          "2 affiliations for 1 authors; check mapping"
-        ]
-      },
-      {
-        "driveId": "1jYkhRp4Uoj5gT_L0uMqaZ9FzzU29z-a4",
-        "slug": "determinants-voluntary-information-disclosure-deposit-money-banks",
-        "title": "Determinants of Voluntary Information Disclosure of Listed Deposit Money Banks in Nigeria",
-        "authors": [
-          {
-            "name": "Alidu Ikingkham Ekin"
-          },
-          {
-            "name": "Susan Peter Teru"
-          },
-          {
-            "name": "Doka Lenge Shaki"
-          },
-          {
-            "name": "Aliyu Shehu Usman"
-          }
-        ],
-        "abstract": "This study was conducted with the primary aim of examining the determinants of voluntary information disclosure of listed deposit money banks in Nigeria. A quantitative research approach and correlational research design was adopted, and secondary data were gathered for a period of 11 years from 2010 to 2020. The data were sourced from annual reports and accounts of deposit money banks that are listed on the Nigerian Exchange Group as at 30 June 2021. The population of the study sample of consist of 14 deposit money banks and 13 banks were purposely selected for the study. An unweighted Voluntary Disclosure Index (VD) was constructed from a checklist of 90 items, and used as proxy for voluntary information (dependent variable). Firm size (FS), Board Size (BS), Bord Independence (BiD), Leverage (LEV) financial performance (P) and Number of shareholders (NSH) where used as proxies for determinants of voluntary information disclosure (independent variables). The study employed Random Effect regression with the aid of STATA 13 to model the effect or the independent variables on the dependent variable. Result of Robust Random Effect regression analysis revealed that Firm size and the Number of Shareholders both have a positive and statistically significant effect on voluntary information disclosure of listed deposit money banks in Nigeria at 1% significance level, while Leverage showed a negative and statistically significant impact on voluntary information disclosure at 1%. Board independence (BiD) and Financial Performance (P) both showed positive but statistically insignificant impact on voluntary information disclosure at 1%, 5% and 10%; while Board Size (BS) showed an insignificant negative effect on VD. Based on the results of the analysis, it was concluded that Firm size, Leverage, and Number of Shareholders are determinants of voluntary disclosure of listed deposit money banks in Nigeria. The study recommended inter alia, the need for listed deposit money banks to make more information available voluntarily to minimise agency cost and enhance informed decision by stakeholders.",
-        "keywords": [
-          "Determinants",
-          "Voluntary Information Disclosure"
-        ],
-        "firstPage": 1,
-        "lastPage": 17,
-        "pages": 17,
-        "warnings": [
-          "2 affiliations for 4 authors; check mapping"
-        ]
-      },
-      {
-        "driveId": "1XfBEbvmirUviq9sMxuAxEaR7CIse0-p6",
-        "slug": "corporate-governance-mechanisms-risk-management-deposits-money-banks",
-        "title": "Corporate Governance Mechanisms and Risk Management of Listed Deposits Money Banks in Nigeria",
-        "authors": [
-          {
-            "name": "H. L. Teru",
-            "email": "laraidahiru@gmail.com",
-            "isCorresponding": true
-          },
-          {
-            "name": "S. P"
-          },
-          {
-            "name": "A. S."
-          },
-          {
-            "name": "D. S."
-          }
-        ],
-        "abstract": "This research examines the impact of corporate governance mechanism on risk management of listed deposits money banks in Nigeria for the period 2011-2021. The research adopted ex-post facto research design to entails the use of annual report and accounts of the quoted deposits money Banks under research. Panel data analysis was employed to adopt the Random-effect GLS regression technique to analyze data which were in time series simultaneously, the hypotheses were analyzed and tested using Stata Version 12. The result reveals that board independence has positive impact on credit risk and liquidity risk as well as a negative significant to the capital risk in Nigeria. Regarding gender diversity, the research found that there is a positive relationship of GDP with capital risk, credit risk, and also positively significant to liquidity risk. Further findings equally suggest that there is a positive and significant impact on GDP with capital risk, credit risk, and also positively significant to liquidity risk. In line with the findings, it is concluded that companies must also be individually involved in risk management responsibilities otherwise; banks may have a low reputation, low profits, and low resources. Further study was recommended on the board size so that the banks can maintain relatively small board size dominated by outside directors within the provisions of the code of corporate governance for banks.",
-        "keywords": [
-          "Corporate Governance Mechanism",
-          "Risk Management",
-          "capital risk",
-          "Liquidity risk",
-          "Deposit money",
-          "Bank",
-          "Board size"
-        ],
-        "firstPage": 1,
-        "lastPage": 9,
-        "pages": 9,
-        "warnings": [
-          "2 affiliations for 4 authors; check mapping"
-        ]
-      },
-      {
-        "driveId": "1vHaNJkJzKXL0_v_A5cJC4wFp5TabtSwo",
-        "slug": "electronic-tax-administration-taxpayer-s-compliance-attitude-nigerian-north-east-region",
-        "title": "Electronic Tax Administration and Taxpayer S Compliance Attitude in Nigerian North East Region Empirical Evidence from Taraba State",
-        "authors": [
-          {
-            "name": "Umar Abdulkadir& James O. Alabede",
-            "email": "umaradulkadir84@gmail.com",
-            "isCorresponding": true
-          }
-        ],
-        "abstract": "This study examines the impact of electronic tax administration on tax payers’ compliance attitude in Taraba State, Nigeria. The study was conducted using cross sectional data collected with the instrument of questionnaires that were administrated on a sample of 312 individual taxpayers drawn from the three senatorial zones of Taraba State. The data of the study which were subjected to multiple regression analysis provide an interesting revelation about connection between electronic tax administration system and taxpayers’ compliance attitude in Taraba State. First, the results established that electronic tax awareness is positive and significant on tax payers’ compliance attitude. Furthermore, the study also found perceived ease of use as well as electronic tax payment to exhibit positive and significant impact on taxpayers’ compliance attitude. However, unlike the other findings, the results revealed that electronic tax service quality exerted negative impact on taxpayer’s compliance attitude. By implication, the findings of this study suggest that for electronic tax administration system to have the right impact on individual taxpayers’ compliance attitude in Taraba State, policy makers have to direct their attentions and efforts toward improving electronic tax awareness, perceived ease of use of online tax service, and electronic tax payment.",
-        "keywords": [
-          "Electronic tax administration",
-          "Tax compliance",
-          "Electronic Tax Awareness",
-          "Electronic Tax Payment",
-          "Electronic Tax Service Quality"
-        ],
-        "firstPage": 1,
-        "lastPage": 19,
-        "pages": 19,
-        "warnings": [
-          "2 affiliations for 1 authors; check mapping"
-        ]
-      },
-      {
         "driveId": "1YCcT4r7wL5wxsJ1_shGqGMz8A94T8lpg",
         "slug": "risk-parameters-profitability-deposit-money-banks",
         "title": "Risk Parameters and Profitability of Listed Deposit Money Banks in Nigeria",
         "authors": [
           {
-            "name": "Is’Haq Sama’Ila",
+            "name": "Is’haq Alhaji Sama’ila",
             "affiliation": "Department of Accounting, Bayero University, Kano, Nigeria",
             "email": "ishaqabuhadaira@gmail.com"
           },
@@ -202,55 +86,71 @@
         "firstPage": 1,
         "lastPage": 15,
         "pages": 15,
-        "warnings": []
+        "warnings": [],
+        "reviewed": true
       },
       {
-        "driveId": "1BuMDKJt7oiAJM_a7b56qGAvKzB0AKunF",
-        "slug": "work-stress-employee-performance-taraba-state-civil-service-commission-taraba-state",
-        "title": "Effect of Work Stress on Employee Performance in Taraba State Civil Service Commission, Taraba State",
+        "driveId": "1wED-JqgQ1nE9spoTT8yE_ZC2uO0_a833",
+        "slug": "audit-committee-independence-audit-quality-deposit-money-banks",
+        "title": "Audit Committee Independence and Audit Quality of Nigeria Listed Deposit Money Banks",
         "authors": [
           {
-            "name": "Mansur Bello, Alfred Anthony Kwanti, Bashir Abdullahi Baba& Musa Baba"
-          }
-        ],
-        "abstract": "The title of this study was “effect of work stress on employee performance in Taraba state civil service commission, Taraba State”. The objective of this study is to determine the effect of work stress on employee performance in the Taraba State civil service commission, Taraba state. The population of this study was 23,000 and the sample size of 393 was computed using the Slovenes formula, data source from a primary and secondary source, and data collected were analyzed using descriptive statistics and simple linear regression analysis to test the hypothesis under study. The findings of this study proved that work stress has a significant effect on employee performance in Taraba State civil service commission, Taraba state. The study concluded work stress has a significant effect on employee performance in Taraba state civil service commission, Taraba state and therefore, the study accepted the alternate hypothesis (Ha) whose state work stress has a significant effect on employee performance in Taraba state civil service commission and rejected null hypothesis (HO) whose state work stress does not have a significant effect on employee performance in Taraba state civil service commission. The study recommends that: Government must assess the level of their employee’s knowledge and skills and whether they will be able to meet the deadlines of the task assigned to them and give employees with work maturity and control over their work, Taraba state government must invest in a stress management strategy that will help increase employee’s performance, Time management training should be given to all employees continuously and Permanent secretaries and directors in all ministries should revise their decision-making strategy and introduce stress management techniques at Taraba state civil service commission.",
-        "keywords": [
-          "Work stress",
-          "Performance and Employee performance"
-        ],
-        "firstPage": 2,
-        "lastPage": 16,
-        "pages": 15,
-        "warnings": [
-          "3 affiliations for 1 authors; check mapping"
-        ]
-      },
-      {
-        "driveId": "1_2mzq1FCCDBz3ZhWh9Hg-cEcimjkzkKd",
-        "slug": "microfinance-institutions-small-medium-enterprises-smes-growth-taraba",
-        "title": "Impact of Microfinance Institutions on Small and Medium Enterprises (SMEs) Growth in Taraba",
-        "authors": [
-          {
-            "name": "Enterprises (SMEs) Growth IN Taraba",
-            "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo"
+            "name": "Grace Omoyeni Adewinmisi",
+            "affiliation": "Department of Accounting, Faculty of Management Sciences, Nigerian Defence Academy, Kaduna, Kaduna State, Nigeria"
           },
           {
-            "name": "Samuel Emmanuel Yerima, El-Maude Jibreel Gambo& Kaku Umar",
-            "affiliation": "Madibbo Adama University of Technology, Yola"
+            "name": "Mohammed Ahmed",
+            "affiliation": "Department of Accountancy, Federal Polytechnic, Bida, Niger State, Nigeria"
+          },
+          {
+            "name": "Onipe Adabenege Yahaya",
+            "affiliation": "Department of Accounting, Faculty of Management Sciences, Nigerian Defence Academy, Kaduna, Kaduna State, Nigeria"
           }
         ],
-        "abstract": "This study investigates the impact of microfinance institutions on small and medium enterprises (SMES) growth in Taraba. The main objectives were to examine the impact of microloan, interest rate, loan duration and experience on SMEs growth in Tarabba State. The study employed survey research design and multiple regression analysis to analyze a survey of 174 randomly selected SMEs in Taraba State. The study found strong evidence that access to microfinance does enhance growth of SMEs in Taraba State. However, other SMEs characteristics such as loan duration and experience are found to have negatively impacted on enterprise growth, but not significant. The study recommends SMEs operators to utilize the benefits of MFBs to promoting their business and in the long run improve the economy performance; and that MFBs should increase the duration of their clients' loans, or spread the repayment over a longer period of time and in that way enable the clients to have greater use of the loan over a longer period for the acquisition of capital assets and technology.",
+        "abstract": "Due to the failures of several corporations world-wide, interest in audit quality along with other corporate governance measures has become matter of interest among corporation’s stakeholders. Furthermore, findings from several empirical literatures are mixed and inconsistent. Also, there is the added advantage of simplicity of the sector, model and method used in this article. Most of the past studies were carried out in developed countries; this present study looks at the evidence from emerging country. Consequent upon these, we interrogated the place of audit committee independence in audit quality. The study used Principal Component Analysis to select the audit committee characteristic to investigate. In addition, we examined data from 13 publicly traded deposit money banks from 2011 to 2020. We developed a Probit regression model that incorporates auditor independence as audit quality determinant. The paper used Panel Corrected Standard Error in the regression method and established that independence loads negatively and significantly with quality of audit. Model specification error test (linktest and ovtest) rejects the initial inclusion of control variables such as gender, size and meetings. The residual indicated that there was need for transformation (cubic root) and absence of heteroskedasticity. The paper provided practical and policy implications for investors, managers, regulators, policymakers, users of financial reports and accounts, researchers and governments. Banks should appoint credible and knowledgeable people to audit committee.",
         "keywords": [
-          "Microfinance",
-          "SMEs",
-          "Institutions",
-          "Growth",
-          "Taraba"
+          "audit committee",
+          "audit quality",
+          "banks",
+          "big4",
+          "independence",
+          "Nigeria"
         ],
-        "firstPage": 2,
-        "lastPage": 19,
-        "pages": 18,
-        "warnings": []
+        "firstPage": 16,
+        "lastPage": 26,
+        "pages": 11,
+        "warnings": [],
+        "reviewed": true
+      },
+      {
+        "driveId": "1vHaNJkJzKXL0_v_A5cJC4wFp5TabtSwo",
+        "slug": "electronic-tax-administration-taxpayer-s-compliance-attitude-nigerian-north-east-region",
+        "title": "Electronic Tax Administration and Taxpayer's Compliance Attitude in Nigerian North East Region: Empirical Evidence from Taraba State",
+        "authors": [
+          {
+            "name": "Umar Abdulkadir",
+            "affiliation": "Department of Accounting, Taraba State University Jalingo, Taraba State",
+            "email": "umaradulkadir84@gmail.com"
+          },
+          {
+            "name": "James O. Alabede",
+            "affiliation": "Department of Accounting, Federal University Wukari, Taraba State",
+            "email": "joalabede@yahoo.com"
+          }
+        ],
+        "abstract": "This study examines the impact of electronic tax administration on tax payers’ compliance attitude in Taraba State, Nigeria. The study was conducted using cross sectional data collected with the instrument of questionnaires that were administrated on a sample of 312 individual taxpayers drawn from the three senatorial zones of Taraba State. The data of the study which were subjected to multiple regression analysis provide an interesting revelation about connection between electronic tax administration system and taxpayers’ compliance attitude in Taraba State. First, the results established that electronic tax awareness is positive and significant on tax payers’ compliance attitude. Furthermore, the study also found perceived ease of use as well as electronic tax payment to exhibit positive and significant impact on taxpayers’ compliance attitude. However, unlike the other findings, the results revealed that electronic tax service quality exerted negative impact on taxpayer’s compliance attitude. By implication, the findings of this study suggest that for electronic tax administration system to have the right impact on individual taxpayers’ compliance attitude in Taraba State, policy makers have to direct their attentions and efforts toward improving electronic tax awareness, perceived ease of use of online tax service, and electronic tax payment.",
+        "keywords": [
+          "Electronic tax administration",
+          "Tax compliance",
+          "Electronic Tax Awareness",
+          "Electronic Tax Payment",
+          "Electronic Tax Service Quality"
+        ],
+        "firstPage": 27,
+        "lastPage": 45,
+        "pages": 19,
+        "warnings": [],
+        "reviewed": true
       },
       {
         "driveId": "1xvJoaLYMOUk3_wyPfX92rjRVkxSie6qd",
@@ -258,7 +158,20 @@
         "title": "Impact of Forensic Audit on Fraud Control in Some Listed Deposit Money Banks",
         "authors": [
           {
-            "name": "Nuruddeen Bello, Jibreella El-Maude, Musa Aliyu Bakari, Usman Adamu"
+            "name": "Nuruddeen Bello",
+            "affiliation": "MSc scholars, Department of Accounting, Taraba State University, Jalingo"
+          },
+          {
+            "name": "Jibreella El-maude",
+            "affiliation": "Department of Accounting, Madibbo Adama University of Technology, Yola"
+          },
+          {
+            "name": "Musa Aliyu Bakari",
+            "affiliation": "MSc scholars, Department of Accounting, Taraba State University, Jalingo"
+          },
+          {
+            "name": "Usman Adamu",
+            "affiliation": "Department of Public Administration Federal Polytechnic Bali"
           }
         ],
         "abstract": "This research examines the Impact of Forensic Audit on Fraud Control in Some Listed Deposit Money Banks Jalingo. Survey research was conducted and questionnaire instrument was used in some listed deposit money banks Jalingo and data obtained via the questionnaires was analyzed using Multiple Regression statistical tools. Finding reveals, a significant impact of forensic audit on fraud control in some listed deposit money banks Jalingo. The combined impact of majority (litigation support and professional expertise) shows a positive impact on fraud control, but for forensic investigation which have insignificant impact on fraud control in some listed deposit money bank. , it was recommended that bank management should employ forensic audit by revising the existing laws such that the forensic auditors are integrated in the audit team or committee with this, the auditors will have more tools to effectively carry out on fraud control. In addition, forensic auditors should take advantage of the modern accounting and auditing software to enhance efficiency and smooth operation of forensic audit as it will help enhance investigative services.",
@@ -268,36 +181,50 @@
           "litigation support",
           "professional expertise"
         ],
-        "firstPage": 2,
-        "lastPage": 14,
+        "firstPage": 46,
+        "lastPage": 58,
         "pages": 13,
-        "warnings": [
-          "3 affiliations for 1 authors; check mapping"
-        ]
+        "warnings": [],
+        "reviewed": true
       },
       {
-        "driveId": "1aKZmpp6lR9eOpaQyED4hzQhF0aM4PWWD",
-        "slug": "auditors-independence-financial-reporting-quality-deposit-money-banks",
-        "title": "Effect of Auditors’ Independence on Financial Reporting Quality of Listed Deposit Money Banks in Nigeria",
+        "driveId": "1XfBEbvmirUviq9sMxuAxEaR7CIse0-p6",
+        "slug": "corporate-governance-mechanisms-risk-management-deposits-money-banks",
+        "title": "Corporate Governance Mechanisms and Risk Management of Listed Deposits Money Banks in Nigeria",
         "authors": [
           {
-            "name": "Moses M. Akyara& El-Maude Jibreel Gambo& Kaku Umar"
+            "name": "Dahiru, H. L.",
+            "affiliation": "Rectory Department, Audit Unit, Federal Polytechnic, Bali, Taraba State",
+            "email": "laraidahiru@gmail.com"
+          },
+          {
+            "name": "Teru, S. P.",
+            "affiliation": "Department of Accounting Faculty of Management Sciences, Taraba State University"
+          },
+          {
+            "name": "Usman, A. S.",
+            "affiliation": "Department of Accounting Faculty of Management Sciences, Taraba State University"
+          },
+          {
+            "name": "Lenge, D. S.",
+            "affiliation": "Department of Accounting Faculty of Management Sciences, Taraba State University"
           }
         ],
-        "abstract": "This paper examines the effect of auditors’ independence on financial reporting quality of listed deposit money banks in Nigeria from 2015-2020. Data for the study were collected from the annual reports and accounts of the ten (10) sampled deposit banks and panel regression analysis was used as a technique for data analysis. The study finds that there is an insignificant negative relationship between audit tenure (AUDTEN), firm size (FSIZE) and financial reporting quality using earning management as a measure. Audit fee (AFEE) and leverage (EBLLA) however exhibits a positive insignificant relationship with earning management (EMGT). The study recommends that regulatory authorities should regulate how much firms pay as audit fees in order to ensure a better earnings management for money deposit money banks in Nigeria, money deposit banks in Nigeria should always strengthen their auditors’ independence according to lay down policies, Security and Exchange Commission should continue to uphold the policy of ensuring that tenure of auditors be more stable. Money deposit banks in Nigeria should continue to maximize opportunities and advantages that align to firms operating in the market for better improvement in operations and increase in earning management, since some firms are able to enjoy larger economic of scales.",
+        "abstract": "This research examines the impact of corporate governance mechanism on risk management of listed deposits money banks in Nigeria for the period 2011-2021. The research adopted ex-post facto research design to entails the use of annual report and accounts of the quoted deposits money Banks under research. Panel data analysis was employed to adopt the Random-effect GLS regression technique to analyze data which were in time series simultaneously, the hypotheses were analyzed and tested using Stata Version 12. The result reveals that board independence has positive impact on credit risk and liquidity risk as well as a negative significant to the capital risk in Nigeria. Regarding gender diversity, the research found that there is a positive relationship of GDP with capital risk, credit risk, and also positively significant to liquidity risk. Further findings equally suggest that there is a positive and significant impact on GDP with capital risk, credit risk, and also positively significant to liquidity risk. In line with the findings, it is concluded that companies must also be individually involved in risk management responsibilities otherwise; banks may have a low reputation, low profits, and low resources. Further study was recommended on the board size so that the banks can maintain relatively small board size dominated by outside directors within the provisions of the code of corporate governance for banks.",
         "keywords": [
-          "Auditor",
-          "Independence",
-          "Auditors’ independence",
-          "Quality",
-          "Financial report"
+          "Corporate Governance Mechanism",
+          "Risk Management",
+          "capital risk",
+          "Liquidity risk",
+          "Deposit money",
+          "Bank",
+          "Board size"
         ],
-        "firstPage": 2,
-        "lastPage": 10,
+        "firstPage": 59,
+        "lastPage": 67,
         "pages": 9,
-        "warnings": [
-          "2 affiliations for 1 authors; check mapping"
-        ]
+        "warnings": [],
+        "reviewed": true
       },
       {
         "driveId": "1r_Ne3dlGFUnX909GvJGjlqEkvcOV6Dus",
@@ -305,22 +232,22 @@
         "title": "Effect of Pension Fund Assets Investment on Risk in Nigeria",
         "authors": [
           {
-            "name": "Aliyu Bakari",
-            "affiliation": "MSc scholar. Department of Accounting, Taraba State University, Jalingo",
+            "name": "Musa, Aliyu Bakari",
+            "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo",
             "email": "aliyumusa592@gmail.com"
           },
           {
-            "name": "Hamidu Kara",
+            "name": "Abubakar, Hamidu Kara",
             "affiliation": "Department of Agric Econs & Extension, Taraba State University, Jalingo",
             "email": "abhamidkara@gmail.com"
           },
           {
-            "name": "Nuruddeen& Faisal",
+            "name": "Bello, Nuruddeen",
             "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo",
             "email": "nuruddeenbellododo@gmail.com"
           },
           {
-            "name": "Mohammed Gambo",
+            "name": "Faisal, Mohammed Gambo",
             "affiliation": "Department of Biochemistry/Chemistry, Federal Polytechnic Bali",
             "email": "Fysalmohammed2015@gmail.com"
           }
@@ -332,245 +259,11 @@
           "Bonds",
           "Treasury bills"
         ],
-        "firstPage": 4,
-        "lastPage": 17,
+        "firstPage": 68,
+        "lastPage": 81,
         "pages": 14,
-        "warnings": []
-      },
-      {
-        "driveId": "1WGsJxiJxsIvJAjcCwCUpENAK4iYxE9kl",
-        "slug": "credit-facilities-performance-smes-jalingo-metropolis",
-        "title": "Impact of Credit Facilities on Performance of SMEs in Jalingo Metropolis",
-        "authors": [
-          {
-            "name": "Impact OF Credit Facilities ON Performance OF SMEs IN Jalingo Metropolis Isyaku Maryam Mohammed",
-            "affiliation": "Department of Accounting, Madibbo Adama, University of Technology, Yola",
-            "email": "Williamsbala10@yahoo.com",
-            "isCorresponding": true
-          },
-          {
-            "name": "Williams Balla",
-            "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo"
-          }
-        ],
-        "abstract": "This study examined the impact of credit facilities to the performance of small and medium enterprises in Jalingo metropolis. The study focusses on assessing how trade credit, bank credit and bank overdraft affects the financial performance of SMEs. The study hinged on the growth theory in explaining the concepts. The survey design was adopted for the study with the use of the questionnaire instrument issued to 196 SMEs randomly sampled out of 387 registered SMEs with corporate affairs commission. Cronbach alpha was used to test the reliability of the instrument. The data was represented using frequency and simple percentage. Robust test was carried out on the data after which multiple regression was conducted to test the impact of the predictors on the dependent variable with the use of SPSS 25. The findings of the study revealed that trade credit has no significant impact on performance of SMEs in Jalingo metropolis with a negative (coefficient -.016) and significance of .73. Bank credit showed a positive and significant impact on financial performance of SMEs in Jalingo with a coefficient of 0.034 and significance of .023. Overdraft has a significant impact on performance of SMEs in Jalingo metropolis. It shows a positive coefficient of 0.949 and significance of .000. The study recommends among others that suppliers of trade credit should visit SMEs by way of monitoring and creating awareness for granting credit and they should ensure that the purpose of trade credit granted is utilized accordingly.",
-        "keywords": [
-          "Credit facilities",
-          "performance",
-          "SMEs",
-          "Jalingo"
-        ],
-        "firstPage": 12,
-        "lastPage": 30,
-        "pages": 19,
-        "warnings": []
-      },
-      {
-        "driveId": "1Uek6IUkOkNkhZSG3oTPxOFP2kfindUun",
-        "slug": "selected-board-attributes-tax-aggressiveness-quoted-manufacturing-companies",
-        "title": "Effect of Selected Board Attributes on Tax Aggressiveness of Quoted Manufacturing Companies in Nigeria",
-        "authors": [
-          {
-            "name": "Osuza Alex Adi",
-            "affiliation": "Department of Taxation, Nasarawa State University, Keffi",
-            "email": "osuzaalex@gmail.com"
-          },
-          {
-            "name": "Hassan Ibrahim",
-            "affiliation": "Department of Accounting, Nasarawa State University, Keffi",
-            "email": "hassansalhas@gmail.com"
-          },
-          {
-            "name": "Abbdulkarim Shaibu Alhassan& Usman Tanimu Gadi",
-            "affiliation": "Department of Accounting, Nasarawa State University, Keffi",
-            "email": "alhassanas@nsuk.edu.ng"
-          }
-        ],
-        "abstract": "This study examines the effect of selected board attributes on tax aggressiveness of quoted manufacturing companies in Nigeria. The study examines the combined effect of female directors and board financial expertise on tax aggressiveness of quoted manufacturing companies in Nigeria. Tax aggressiveness was measured using effective tax rate while female directors and financial expertise were measured using proportion of female directors on the board to the total number of board size and number of directors with financial expertise to the total number of board size on the board respectively. This study uses the longitudinal research design. The population of the study is the entire listed manufacturing companies in the Nigerian stock exchange. The sample size of twenty-two were selected. Data were sourced from the annual financial statements of the companies for the period (2011-2020). The data was analyzed using multiple regression analysis technique. The result of the study shows that female directors have negative and insignificant effect on tax aggressiveness. However, the study finds statistical evidence which suggests that boards financial expertise has significant effect on tax aggressiveness in the manufacturing sector. From the findings, it was concluded that board attributes have strong explanatory power on tax aggressiveness. The study recommends that since management could aspire to avoid more taxes, because they estimate the tax benefits too high, more external board members with accounting and corporate reporting knowledge should be admitted on the boards to curtail managerial aggressive tax planning.",
-        "keywords": [
-          "Tax Aggressiveness",
-          "Female Directors",
-          "Financial Expertise"
-        ],
-        "firstPage": 123,
-        "lastPage": 136,
-        "pages": 14,
-        "warnings": []
-      },
-      {
-        "driveId": "1wED-JqgQ1nE9spoTT8yE_ZC2uO0_a833",
-        "slug": "audit-committee-independence-audit-quality-deposit-money-banks",
-        "title": "Audit Committee Independence and Audit Quality of Nigeria Listed Deposit Money Banks",
-        "authors": [
-          {
-            "name": "Grace Omoyeni Adewinmisi, Mohammed Ahmed, Onipe Adabenege Yahaya"
-          }
-        ],
-        "abstract": "Due to the failures of several corporations world-wide, interest in audit quality along with other corporate governance measures has become matter of interest among corporation’s stakeholders. Furthermore, findings from several empirical literatures are mixed and inconsistent. Also, there is the added advantage of simplicity of the sector, model and method used in this article. Most of the past studies were carried out in developed countries; this present study looks at the evidence from emerging country. Consequent upon these, we interrogated the place of audit committee independence in audit quality. The study used Principal Component Analysis to select the audit committee characteristic to investigate. In addition, we examined data from 13 publicly traded deposit money banks from 2011 to 2020. We developed a Probit regression model that incorporates auditor independence as audit quality determinant. The paper used Panel Corrected Standard Error in the regression method and established that independence loads negatively and significantly with quality of audit. Model specification error test (linktest and ovtest) rejects the initial inclusion of control variables such as gender, size and meetings. The residual indicated that there was need for transformation (cubic root) and absence of heteroskedasticity. The paper provided practical and policy implications for investors, managers, regulators, policymakers, users of financial reports and accounts, researchers and governments. Banks should appoint credible and knowledgeable people to audit committee.",
-        "keywords": [
-          "audit committee",
-          "audit quality",
-          "banks",
-          "big4",
-          "independence",
-          "Nigeria JEL classification: G2",
-          "G32",
-          "G34",
-          "L25 Cite this article: Adewinmisi",
-          "G. O",
-          "Ahmed",
-          "M",
-          "& Yahaya",
-          "O. A. (2022). Audit committee"
-        ],
-        "firstPage": 123,
-        "lastPage": 133,
-        "pages": 11,
-        "warnings": [
-          "2 affiliations for 1 authors; check mapping"
-        ]
-      },
-      {
-        "driveId": "1aAK_BjBArxE83UF687Iorx2LVeq4znU5",
-        "slug": "tsuijaf-v1i3-preliminary-pages",
-        "title": "Tsuijaf V1i3 Preliminary Pages",
-        "authors": [],
-        "abstract": "",
-        "keywords": [],
-        "pages": 5,
-        "hold": "Front matter (preliminary pages), not a paper.",
-        "warnings": [
-          "authors not found",
-          "9 affiliations for 0 authors; check mapping",
-          "abstract not found",
-          "keywords not found",
-          "start page not found"
-        ]
-      },
-      {
-        "driveId": "1LxNNqDnYc_EraoqP87dPXW_8ZKle4nqj",
-        "slug": "audit-committee-attributes-financial-performance-consumer-industries",
-        "title": "The Impact of Audit Committee Attributes on Financial Performance of Listed Consumer Industries in Nigeria",
-        "authors": [
-          {
-            "name": "Rabiu Saminu Jibril",
-            "affiliation": "Kano State Polytechnic, Kano, Nigeria",
-            "email": "rabiu.saminujibril@gmail.com",
-            "isCorresponding": true
-          },
-          {
-            "name": "Hafsat Aminu Maikano",
-            "affiliation": "Kano State Polytechnic, Kano, Nigeria"
-          }
-        ],
-        "abstract": "This study examines the effect of audit committee attribute on the financial performance of listed consumer goods companies in Nigeria for the period of 11 years from (2011-2021). A census sampling technique was used; the study selected 15 consumer goods firms listed on the Nigerian Stock Exchange. Descriptive and multiple regression analysis was run in the study to analyze financial performance figures, while correlation and regression analysis was conducted to test the relationship between variables. The study finds that audit committee size was significantly and positively related to financial performance, whereas, audit committee independence and audit committee meetings were insignificantly related to financial performance. However, the study recommends that companies should ensure a large number of members of the audit committee. The study also recommends that audit members should reduce the number of meetings conducted annually these might bring about confusion and too many opinions and the decision that could lead to a poor financial performance by firms",
-        "keywords": [
-          "Audit committee",
-          "Attributes",
-          "Financial performance",
-          "Consumer goods"
-        ],
-        "pages": 24,
-        "warnings": [
-          "start page not found"
-        ]
-      },
-      {
-        "driveId": "1hdgzhxzzJ5HCfy0jwajTJGZFgfXlHWaf",
-        "slug": "firm-attributes-tax-aggressiveness-quoted-commercial-banks",
-        "title": "Effect of Firm Attributes on Tax Aggressiveness of Quoted Commercial Banks Nigeria",
-        "authors": [
-          {
-            "name": "Isah Yahaya Danladi",
-            "affiliation": "Department of Accounting, Ibrahim Badamasi Babangida, University, Lapai",
-            "email": "isahdyahaya@gmail.com",
-            "isCorresponding": true
-          },
-          {
-            "name": "Garba Abubakar Alhassan",
-            "affiliation": "Department of Accounting, Ibrahim Badamasi Babangida, University, Lapai"
-          }
-        ],
-        "abstract": "This study assessed the effect of firm size, profitability, liquidity and leverage on tax aggressiveness in the Nigerian banking sector. The population of the study consists of fifteen (14) st Deposit Money Banks (DMBs) whose shares were listed on the Nigerian Stock Exchange as of 31 December 2021, from which a sample size of ten (10) banks was selected using the judgmental technique based on Banks with international authorization. The secondary source of data collection method was used to generate data from the ten (10) annual financial statements of the sampled banks for a period of five years (2017-2021). Data generated from the annual reports and accounts were analysed using descriptive statistics and Ordinary Least Square (OLS) regression. Our findings revealed that firm size, leverage, and liquidity have a significant effect on tax aggressiveness while profitability has an insignificant effect on tax aggressiveness in the Nigerian banking sector. The study concluded that firm characteristics are reliable operating mechanisms for predicting the level of aggressive tax planning in the Nigerian banking sector. From the findings and conclusion, the study recommended that the drive for tax policy in the banks should focus on the expansion of assets and creating more value for the banks. The initial focus of tax authorities should be on creating a tax culture amongst the people, not on maximizing revenue or enforcing stringent compliance measures. Finally, the Federal Inland Revenue Service and its states counterparts should further be strengthened to reposition them for better service delivery through more manpower, better training of personnel and adequate funding for more administrative control.",
-        "keywords": [
-          "Tax aggressiveness",
-          "firm attributes",
-          "liquidity",
-          "profitability",
-          "leverage",
-          "firm size"
-        ],
-        "pages": 21,
-        "warnings": [
-          "start page not found"
-        ]
-      },
-      {
-        "driveId": "1ekV8OyVfN1TUkGgpD7HYvxoO9an24iln",
-        "slug": "moderating-board-financial-expertise-relationship-intellectual-capital-market-value",
-        "title": "Moderating Effect of Board Financial Expertise on the Relationship between Intellectual Capital and Market Value of Listed Deposit Money Banks in Nigeria",
-        "authors": [
-          {
-            "name": "Isah Danladi",
-            "affiliation": "Department of Business Administration, Nasarawa State University, Keffi"
-          }
-        ],
-        "abstract": "The global economic environment has witnessed a transformation from a traditional tangible to a new intangible economy due to globalization, and exponential growth of technological changes. The new economy, which has been tagged as a knowledge-based economy, can improve the competitive advantage of organizations. Intellectual capital is knowledge assets which belong to an entity and most importantly capable of improving the competitive power of the entity by adding value to the corporate organization. It is based on this that the study examined moderating effect of board financial expertise on the relationship between intellectual capital and market value of listed deposit money banks in Nigeria from 2011-2020. The study adopts an ex-post facto research design and intellectual capital is measured by human capital, structural capital and relational capital efficiency while market value is measured by market value added. Panel multiple regression is used for the analysis. From the analysis, the study found that human capital efficiency has a positive but insignificant effect on market value added, structural capital efficiency has a positive significant effect on market value added, and; relational capital efficiency has a negative but insignificant effect on market value added. Furthermore, moderated human capital efficiency has a positive significant effect on market value added, moderated structural capital efficiency has a negative significant effect on market value added while moderated relational capital efficiency has a positive but insignificant effect on market value added. Based on the finding, the study recommends that banks should pay sufficient attention to human capital since it is considered the most significant asset to the company by implementing policies that will enhance and upgrade their employees' skills and competence in the area of training and development.",
-        "keywords": [
-          "Intellectual capital",
-          "Human capital",
-          "Structural capital",
-          "Relational capital",
-          "Market value"
-        ],
-        "pages": 17,
-        "warnings": [
-          "start page not found"
-        ]
-      },
-      {
-        "driveId": "1tcXTmFeuSqh0phqOvNxNm-m-Cdw3Bs5t",
-        "slug": "corporate-governance-mechanisms-corporate-social-responsibility-nigerian-financial-service",
-        "title": "Effect of Corporate Governance Mechanisms on Corporate Social Responsibility of Nigerian Listed Financial Service Firms",
-        "authors": [
-          {
-            "name": "Magaji Bitrus",
-            "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo"
-          }
-        ],
-        "abstract": "It has been indicated in the literature that corporate governance practices play important role in determining the corporate social responsibility (CSR) of organization. However, CSR may differ from sector to sector. One of the sectors worth investigating is the financial sector, which this study examines. This study provides new insight from 46 selected financial service firms using Krejcie and Morgan's formula. Annual panel data sourced from the sampled firms between 2011-2020 were used. The Hausman test was conducted and the random effect model was selected as the consistent and efficient model fit for the study. The findings from the random effect model suggest that board composition and board diversity individual coefficients show strong significantly associated with the corporate social responsibility of listed financial service firms in Nigeria. While board independence and audit committee independence were found to be significant and negatively related to corporate social responsibility. Further evidence revealed that board size is not a significant predictor of corporate social responsibility. Based on the findings the study recommends, financial service firms to revisit the practices of audit committee independence and board diversity to enhance and improve upon such practices. Also, financial service firms should consider appointing a good number of directors for adequate supervisory and monitoring roles. By implication, these findings have demonstrated that corporate governance mechanisms influence CSR in Nigerian listed financial service firms.",
-        "keywords": [
-          "Corporate",
-          "corporate social responsibility",
-          "corporate governance",
-          "finance service firms",
-          "social. .1.1 Introduction"
-        ],
-        "pages": 19,
-        "warnings": [
-          "start page not found"
-        ]
-      },
-      {
-        "driveId": "1jjk8Y_KYUaC7THtJhPcoyUANz6nREXYw",
-        "slug": "firm-characteristics-sustainability-reporting-manufacturing-firms",
-        "title": "Effect of Firm Characteristics on Sustainability Reporting of Listed Manufacturing Firms in Nigeria",
-        "authors": [
-          {
-            "name": "Bagu Abraham Ashaba& Ahmed Abdullahi Ibrahim",
-            "affiliation": "Department of Business Administration, Nasarawa State University, Keffi"
-          }
-        ],
-        "abstract": "This study examines the effect of firm characteristics on sustainability reporting of listed manufacturing firms in Nigeria. The population comprises 56 quoted manufacturing firms in Nigeria while all the population was sampled using the census method covering the periods of 2009 to 2019. The data were analyzed using independent observations test, variance inflation factor test while logistic regression model was used to test the formulated null hypotheses. The results show that profitability has a significant positive effect on corporate sustainability reporting of quoted manufacturing firms in Nigeria for the period under review while leverage has an insignificant negative effect on corporate sustainability reporting (CSR) of quoted manufacturing firms in Nigeria. The study recommends that the management of manufacturing firms in Nigeria should maintain a low financial leverage level to increase the level of disclosure of their corporate sustainability reporting in Nigeria. Also, the management of manufacturing firms in Nigeria should strategies in ways of cost control mechanism to increase their profits to further enhance the level of their corporate sustainability reporting in Nigeria.",
-        "keywords": [
-          "Firm Characteristics",
-          "Sustainability Reporting",
-          "Manufacturing Firms"
-        ],
-        "pages": 18,
-        "warnings": [
-          "start page not found"
-        ]
+        "warnings": [],
+        "reviewed": true
       },
       {
         "driveId": "1-50wZgG7S5ctumTRyJ6WwoF4hjOkzrmT",
@@ -591,9 +284,71 @@
           "Service"
         ],
         "pages": 16,
-        "warnings": [
-          "start page not found"
-        ]
+        "warnings": [],
+        "firstPage": 82,
+        "lastPage": 97,
+        "reviewed": true
+      },
+      {
+        "driveId": "1jYkhRp4Uoj5gT_L0uMqaZ9FzzU29z-a4",
+        "slug": "determinants-voluntary-information-disclosure-deposit-money-banks",
+        "title": "Determinants of Voluntary Information Disclosure of Listed Deposit Money Banks in Nigeria",
+        "authors": [
+          {
+            "name": "Alidu Ikingkham Ekin",
+            "affiliation": "M.Sc. Scholar, Department of Accounting, Taraba State University, Jalingo"
+          },
+          {
+            "name": "Susan Peter Teru",
+            "affiliation": "Department of Accounting, Taraba State University, Jalingo"
+          },
+          {
+            "name": "Doka Lenge Shaki",
+            "affiliation": "Department of Accounting, Taraba State University, Jalingo"
+          },
+          {
+            "name": "Aliyu Shehu Usman",
+            "affiliation": "Department of Accounting, Taraba State University, Jalingo"
+          }
+        ],
+        "abstract": "This study was conducted with the primary aim of examining the determinants of voluntary information disclosure of listed deposit money banks in Nigeria. A quantitative research approach and correlational research design was adopted, and secondary data were gathered for a period of 11 years from 2010 to 2020. The data were sourced from annual reports and accounts of deposit money banks that are listed on the Nigerian Exchange Group as at 30 June 2021. The population of the study sample of consist of 14 deposit money banks and 13 banks were purposely selected for the study. An unweighted Voluntary Disclosure Index (VD) was constructed from a checklist of 90 items, and used as proxy for voluntary information (dependent variable). Firm size (FS), Board Size (BS), Bord Independence (BiD), Leverage (LEV) financial performance (P) and Number of shareholders (NSH) where used as proxies for determinants of voluntary information disclosure (independent variables). The study employed Random Effect regression with the aid of STATA 13 to model the effect or the independent variables on the dependent variable. Result of Robust Random Effect regression analysis revealed that Firm size and the Number of Shareholders both have a positive and statistically significant effect on voluntary information disclosure of listed deposit money banks in Nigeria at 1% significance level, while Leverage showed a negative and statistically significant impact on voluntary information disclosure at 1%. Board independence (BiD) and Financial Performance (P) both showed positive but statistically insignificant impact on voluntary information disclosure at 1%, 5% and 10%; while Board Size (BS) showed an insignificant negative effect on VD. Based on the results of the analysis, it was concluded that Firm size, Leverage, and Number of Shareholders are determinants of voluntary disclosure of listed deposit money banks in Nigeria. The study recommended inter alia, the need for listed deposit money banks to make more information available voluntarily to minimise agency cost and enhance informed decision by stakeholders.",
+        "keywords": [
+          "Determinants",
+          "Voluntary Information Disclosure"
+        ],
+        "firstPage": 98,
+        "lastPage": 114,
+        "pages": 17,
+        "warnings": [],
+        "reviewed": true
+      },
+      {
+        "driveId": "1WGsJxiJxsIvJAjcCwCUpENAK4iYxE9kl",
+        "slug": "credit-facilities-performance-smes-jalingo-metropolis",
+        "title": "Impact of Credit Facilities on Performance of SMEs in Jalingo Metropolis",
+        "authors": [
+          {
+            "name": "Isyaku Maryam Mohammed",
+            "affiliation": "Department of Accounting, Madibbo Adama University of Technology, Yola"
+          },
+          {
+            "name": "Williams Balla",
+            "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo",
+            "email": "Williamsbala10@yahoo.com"
+          }
+        ],
+        "abstract": "This study examined the impact of credit facilities to the performance of small and medium enterprises in Jalingo metropolis. The study focusses on assessing how trade credit, bank credit and bank overdraft affects the financial performance of SMEs. The study hinged on the growth theory in explaining the concepts. The survey design was adopted for the study with the use of the questionnaire instrument issued to 196 SMEs randomly sampled out of 387 registered SMEs with corporate affairs commission. Cronbach alpha was used to test the reliability of the instrument. The data was represented using frequency and simple percentage. Robust test was carried out on the data after which multiple regression was conducted to test the impact of the predictors on the dependent variable with the use of SPSS 25. The findings of the study revealed that trade credit has no significant impact on performance of SMEs in Jalingo metropolis with a negative (coefficient -.016) and significance of .73. Bank credit showed a positive and significant impact on financial performance of SMEs in Jalingo with a coefficient of 0.034 and significance of .023. Overdraft has a significant impact on performance of SMEs in Jalingo metropolis. It shows a positive coefficient of 0.949 and significance of .000. The study recommends among others that suppliers of trade credit should visit SMEs by way of monitoring and creating awareness for granting credit and they should ensure that the purpose of trade credit granted is utilized accordingly.",
+        "keywords": [
+          "Credit facilities",
+          "performance",
+          "SMEs",
+          "Jalingo"
+        ],
+        "firstPage": 115,
+        "lastPage": 133,
+        "pages": 19,
+        "warnings": [],
+        "reviewed": true
       },
       {
         "driveId": "15W6l4VRxwAybBC0dGBMFEcyEE90P7skY",
@@ -601,7 +356,7 @@
         "title": "The Impact of Pension Assets Invested in Treasury Bills on All Share Index in Nigeria Financial Market",
         "authors": [
           {
-            "name": "Victor Samuel",
+            "name": "Falack, Victor Samuel",
             "affiliation": "Department of Accounting, Taraba State University, Jalingo",
             "email": "vfalack@yahoo.com"
           }
@@ -612,12 +367,321 @@
           "Assets",
           "Treasury",
           "Bills",
-          "ASI",
-          "Victor",
-          "Falack"
+          "ASI"
         ],
         "pages": 8,
+        "warnings": [],
+        "firstPage": 143,
+        "lastPage": 150,
+        "reviewed": true
+      },
+      {
+        "driveId": "1_2mzq1FCCDBz3ZhWh9Hg-cEcimjkzkKd",
+        "slug": "microfinance-institutions-small-medium-enterprises-smes-growth-taraba",
+        "title": "Impact of Microfinance Institutions on Small and Medium Enterprises (SMEs) Growth in Taraba",
+        "authors": [
+          {
+            "name": "Samuel Emmanuel Yerima",
+            "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo"
+          },
+          {
+            "name": "El-Maude Jibreel Gambo",
+            "affiliation": "Madibbo Adama University of Technology, Yola"
+          },
+          {
+            "name": "Kaku Umar",
+            "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo"
+          }
+        ],
+        "abstract": "This study investigates the impact of microfinance institutions on small and medium enterprises (SMES) growth in Taraba. The main objectives were to examine the impact of microloan, interest rate, loan duration and experience on SMEs growth in Tarabba State. The study employed survey research design and multiple regression analysis to analyze a survey of 174 randomly selected SMEs in Taraba State. The study found strong evidence that access to microfinance does enhance growth of SMEs in Taraba State. However, other SMEs characteristics such as loan duration and experience are found to have negatively impacted on enterprise growth, but not significant. The study recommends SMEs operators to utilize the benefits of MFBs to promoting their business and in the long run improve the economy performance; and that MFBs should increase the duration of their clients' loans, or spread the repayment over a longer period of time and in that way enable the clients to have greater use of the loan over a longer period for the acquisition of capital assets and technology.",
+        "keywords": [
+          "Microfinance",
+          "SMEs",
+          "Institutions",
+          "Growth",
+          "Taraba"
+        ],
+        "firstPage": 151,
+        "lastPage": 168,
+        "pages": 18,
+        "warnings": [],
+        "reviewed": true
+      },
+      {
+        "driveId": "1jjk8Y_KYUaC7THtJhPcoyUANz6nREXYw",
+        "slug": "firm-characteristics-sustainability-reporting-manufacturing-firms",
+        "title": "Effect of Firm Characteristics on Sustainability Reporting of Listed Manufacturing Firms in Nigeria",
+        "authors": [
+          {
+            "name": "Bagu Abraham Ashaba",
+            "affiliation": "Department of Business Administration, Nasarawa State University, Keffi"
+          },
+          {
+            "name": "Ahmed Abdullahi Ibrahim",
+            "affiliation": "Department of Business Administration, Nasarawa State University, Keffi"
+          }
+        ],
+        "abstract": "This study examines the effect of firm characteristics on sustainability reporting of listed manufacturing firms in Nigeria. The population comprises 56 quoted manufacturing firms in Nigeria while all the population was sampled using the census method covering the periods of 2009 to 2019. The data were analyzed using independent observations test, variance inflation factor test while logistic regression model was used to test the formulated null hypotheses. The results show that profitability has a significant positive effect on corporate sustainability reporting of quoted manufacturing firms in Nigeria for the period under review while leverage has an insignificant negative effect on corporate sustainability reporting (CSR) of quoted manufacturing firms in Nigeria. The study recommends that the management of manufacturing firms in Nigeria should maintain a low financial leverage level to increase the level of disclosure of their corporate sustainability reporting in Nigeria. Also, the management of manufacturing firms in Nigeria should strategies in ways of cost control mechanism to increase their profits to further enhance the level of their corporate sustainability reporting in Nigeria.",
+        "keywords": [
+          "Firm Characteristics",
+          "Sustainability Reporting",
+          "Manufacturing Firms"
+        ],
+        "pages": 18,
+        "warnings": [],
+        "firstPage": 169,
+        "lastPage": 186,
+        "reviewed": true
+      },
+      {
+        "driveId": "1tcXTmFeuSqh0phqOvNxNm-m-Cdw3Bs5t",
+        "slug": "corporate-governance-mechanisms-corporate-social-responsibility-nigerian-financial-service",
+        "title": "Effect of Corporate Governance Mechanisms on Corporate Social Responsibility of Nigerian Listed Financial Service Firms",
+        "authors": [
+          {
+            "name": "Magaji Bitrus",
+            "affiliation": "MSc scholar, Department of Accounting, Taraba State University, Jalingo"
+          }
+        ],
+        "abstract": "It has been indicated in the literature that corporate governance practices play important role in determining the corporate social responsibility (CSR) of organization. However, CSR may differ from sector to sector. One of the sectors worth investigating is the financial sector, which this study examines. This study provides new insight from 46 selected financial service firms using Krejcie and Morgan's formula. Annual panel data sourced from the sampled firms between 2011-2020 were used. The Hausman test was conducted and the random effect model was selected as the consistent and efficient model fit for the study. The findings from the random effect model suggest that board composition and board diversity individual coefficients show strong significantly associated with the corporate social responsibility of listed financial service firms in Nigeria. While board independence and audit committee independence were found to be significant and negatively related to corporate social responsibility. Further evidence revealed that board size is not a significant predictor of corporate social responsibility. Based on the findings the study recommends, financial service firms to revisit the practices of audit committee independence and board diversity to enhance and improve upon such practices. Also, financial service firms should consider appointing a good number of directors for adequate supervisory and monitoring roles. By implication, these findings have demonstrated that corporate governance mechanisms influence CSR in Nigerian listed financial service firms.",
+        "keywords": [
+          "Corporate",
+          "corporate social responsibility",
+          "corporate governance",
+          "finance service firms",
+          "social"
+        ],
+        "pages": 19,
+        "warnings": [],
+        "firstPage": 188,
+        "lastPage": 206,
+        "reviewed": true
+      },
+      {
+        "driveId": "1ekV8OyVfN1TUkGgpD7HYvxoO9an24iln",
+        "slug": "moderating-board-financial-expertise-relationship-intellectual-capital-market-value",
+        "title": "Moderating Effect of Board Financial Expertise on the Relationship between Intellectual Capital and Market Value of Listed Deposit Money Banks in Nigeria",
+        "authors": [
+          {
+            "name": "Yahaya, Isah Danladi",
+            "affiliation": "Department of Business Administration, Nasarawa State University, Keffi"
+          }
+        ],
+        "abstract": "The global economic environment has witnessed a transformation from a traditional tangible to a new intangible economy due to globalization, and exponential growth of technological changes. The new economy, which has been tagged as a knowledge-based economy, can improve the competitive advantage of organizations. Intellectual capital is knowledge assets which belong to an entity and most importantly capable of improving the competitive power of the entity by adding value to the corporate organization. It is based on this that the study examined moderating effect of board financial expertise on the relationship between intellectual capital and market value of listed deposit money banks in Nigeria from 2011-2020. The study adopts an ex-post facto research design and intellectual capital is measured by human capital, structural capital and relational capital efficiency while market value is measured by market value added. Panel multiple regression is used for the analysis. From the analysis, the study found that human capital efficiency has a positive but insignificant effect on market value added, structural capital efficiency has a positive significant effect on market value added, and; relational capital efficiency has a negative but insignificant effect on market value added. Furthermore, moderated human capital efficiency has a positive significant effect on market value added, moderated structural capital efficiency has a negative significant effect on market value added while moderated relational capital efficiency has a positive but insignificant effect on market value added. Based on the finding, the study recommends that banks should pay sufficient attention to human capital since it is considered the most significant asset to the company by implementing policies that will enhance and upgrade their employees' skills and competence in the area of training and development.",
+        "keywords": [
+          "Intellectual capital",
+          "Human capital",
+          "Structural capital",
+          "Relational capital",
+          "Market value"
+        ],
+        "pages": 17,
+        "warnings": [],
+        "firstPage": 207,
+        "lastPage": 223,
+        "reviewed": true
+      },
+      {
+        "driveId": "1BuMDKJt7oiAJM_a7b56qGAvKzB0AKunF",
+        "slug": "work-stress-employee-performance-taraba-state-civil-service-commission-taraba-state",
+        "title": "Effect of Work Stress on Employee Performance in Taraba State Civil Service Commission, Taraba State",
+        "authors": [
+          {
+            "name": "Mansur Bello",
+            "affiliation": "Department of Business Administration, Taraba State University Jalingo, Taraba State"
+          },
+          {
+            "name": "Alfred Anthony Kwanti",
+            "affiliation": "Department of Accounting, Taraba State University Jalingo, Taraba State"
+          },
+          {
+            "name": "Bashir Abdullahi Baba",
+            "affiliation": "Department of Business Administration, Taraba State University Jalingo, Taraba State"
+          },
+          {
+            "name": "Musa Baba",
+            "affiliation": "Taraba State University Jalingo, Taraba State"
+          }
+        ],
+        "abstract": "The title of this study was “effect of work stress on employee performance in Taraba state civil service commission, Taraba State”. The objective of this study is to determine the effect of work stress on employee performance in the Taraba State civil service commission, Taraba state. The population of this study was 23,000 and the sample size of 393 was computed using the Slovenes formula, data source from a primary and secondary source, and data collected were analyzed using descriptive statistics and simple linear regression analysis to test the hypothesis under study. The findings of this study proved that work stress has a significant effect on employee performance in Taraba State civil service commission, Taraba state. The study concluded work stress has a significant effect on employee performance in Taraba state civil service commission, Taraba state and therefore, the study accepted the alternate hypothesis (Ha) whose state work stress has a significant effect on employee performance in Taraba state civil service commission and rejected null hypothesis (HO) whose state work stress does not have a significant effect on employee performance in Taraba state civil service commission. The study recommends that: Government must assess the level of their employee’s knowledge and skills and whether they will be able to meet the deadlines of the task assigned to them and give employees with work maturity and control over their work, Taraba state government must invest in a stress management strategy that will help increase employee’s performance, Time management training should be given to all employees continuously and Permanent secretaries and directors in all ministries should revise their decision-making strategy and introduce stress management techniques at Taraba state civil service commission.",
+        "keywords": [
+          "Work stress",
+          "Performance and Employee performance"
+        ],
+        "firstPage": 224,
+        "lastPage": 238,
+        "pages": 15,
+        "warnings": [],
+        "reviewed": true
+      },
+      {
+        "driveId": "1hdgzhxzzJ5HCfy0jwajTJGZFgfXlHWaf",
+        "slug": "firm-attributes-tax-aggressiveness-quoted-commercial-banks",
+        "title": "Effect of Firm Attributes on Tax Aggressiveness of Quoted Commercial Banks Nigeria",
+        "authors": [
+          {
+            "name": "Isah Yahaya Danladi",
+            "affiliation": "Department of Accounting, Ibrahim Badamasi Babangida University, Lapai",
+            "email": "isahdyahaya@gmail.com"
+          },
+          {
+            "name": "Garba Abubakar Alhassan",
+            "affiliation": "Department of Accounting, Ibrahim Badamasi Babangida University, Lapai"
+          }
+        ],
+        "abstract": "This study assessed the effect of firm size, profitability, liquidity and leverage on tax aggressiveness in the Nigerian banking sector. The population of the study consists of fifteen (14) st Deposit Money Banks (DMBs) whose shares were listed on the Nigerian Stock Exchange as of 31 December 2021, from which a sample size of ten (10) banks was selected using the judgmental technique based on Banks with international authorization. The secondary source of data collection method was used to generate data from the ten (10) annual financial statements of the sampled banks for a period of five years (2017-2021). Data generated from the annual reports and accounts were analysed using descriptive statistics and Ordinary Least Square (OLS) regression. Our findings revealed that firm size, leverage, and liquidity have a significant effect on tax aggressiveness while profitability has an insignificant effect on tax aggressiveness in the Nigerian banking sector. The study concluded that firm characteristics are reliable operating mechanisms for predicting the level of aggressive tax planning in the Nigerian banking sector. From the findings and conclusion, the study recommended that the drive for tax policy in the banks should focus on the expansion of assets and creating more value for the banks. The initial focus of tax authorities should be on creating a tax culture amongst the people, not on maximizing revenue or enforcing stringent compliance measures. Finally, the Federal Inland Revenue Service and its states counterparts should further be strengthened to reposition them for better service delivery through more manpower, better training of personnel and adequate funding for more administrative control.",
+        "keywords": [
+          "Tax aggressiveness",
+          "firm attributes",
+          "liquidity",
+          "profitability",
+          "leverage",
+          "firm size"
+        ],
+        "pages": 21,
+        "warnings": [],
+        "firstPage": 239,
+        "lastPage": 259,
+        "reviewed": true
+      },
+      {
+        "driveId": "1LxNNqDnYc_EraoqP87dPXW_8ZKle4nqj",
+        "slug": "audit-committee-attributes-financial-performance-consumer-industries",
+        "title": "The Impact of Audit Committee Attributes on Financial Performance of Listed Consumer Industries in Nigeria",
+        "authors": [
+          {
+            "name": "Rabiu Saminu Jibril",
+            "affiliation": "Kano State Polytechnic, Kano, Nigeria",
+            "email": "rabiu.saminujibril@gmail.com"
+          },
+          {
+            "name": "Hafsat Aminu Maikano",
+            "affiliation": "Kano State Polytechnic, Kano, Nigeria"
+          }
+        ],
+        "abstract": "This study examines the effect of audit committee attribute on the financial performance of listed consumer goods companies in Nigeria for the period of 11 years from (2011-2021). A census sampling technique was used; the study selected 15 consumer goods firms listed on the Nigerian Stock Exchange. Descriptive and multiple regression analysis was run in the study to analyze financial performance figures, while correlation and regression analysis was conducted to test the relationship between variables. The study finds that audit committee size was significantly and positively related to financial performance, whereas, audit committee independence and audit committee meetings were insignificantly related to financial performance. However, the study recommends that companies should ensure a large number of members of the audit committee. The study also recommends that audit members should reduce the number of meetings conducted annually these might bring about confusion and too many opinions and the decision that could lead to a poor financial performance by firms",
+        "keywords": [
+          "Audit committee",
+          "Attributes",
+          "Financial performance",
+          "Consumer goods"
+        ],
+        "pages": 24,
+        "warnings": [],
+        "firstPage": 260,
+        "lastPage": 283,
+        "reviewed": true
+      },
+      {
+        "driveId": "1Uek6IUkOkNkhZSG3oTPxOFP2kfindUun",
+        "slug": "selected-board-attributes-tax-aggressiveness-quoted-manufacturing-companies",
+        "title": "Effect of Selected Board Attributes on Tax Aggressiveness of Quoted Manufacturing Companies in Nigeria",
+        "authors": [
+          {
+            "name": "Osuza Alex Adi",
+            "affiliation": "Department of Taxation, Nasarawa State University, Keffi",
+            "email": "osuzaalex@gmail.com"
+          },
+          {
+            "name": "Hassan Ibrahim",
+            "affiliation": "DVC Administration, IBBU, Lapai",
+            "email": "hassansalhas@gmail.com"
+          },
+          {
+            "name": "Abbdulkarim Shaibu Alhassan",
+            "affiliation": "Department of Accounting, Nasarawa State University, Keffi",
+            "email": "alhassanas@nsuk.edu.ng"
+          },
+          {
+            "name": "Usman Tanimu Gadi",
+            "affiliation": "Department of Accounting, Nasarawa State University, Keffi"
+          }
+        ],
+        "abstract": "This study examines the effect of selected board attributes on tax aggressiveness of quoted manufacturing companies in Nigeria. The study examines the combined effect of female directors and board financial expertise on tax aggressiveness of quoted manufacturing companies in Nigeria. Tax aggressiveness was measured using effective tax rate while female directors and financial expertise were measured using proportion of female directors on the board to the total number of board size and number of directors with financial expertise to the total number of board size on the board respectively. This study uses the longitudinal research design. The population of the study is the entire listed manufacturing companies in the Nigerian stock exchange. The sample size of twenty-two were selected. Data were sourced from the annual financial statements of the companies for the period (2011-2020). The data was analyzed using multiple regression analysis technique. The result of the study shows that female directors have negative and insignificant effect on tax aggressiveness. However, the study finds statistical evidence which suggests that boards financial expertise has significant effect on tax aggressiveness in the manufacturing sector. From the findings, it was concluded that board attributes have strong explanatory power on tax aggressiveness. The study recommends that since management could aspire to avoid more taxes, because they estimate the tax benefits too high, more external board members with accounting and corporate reporting knowledge should be admitted on the boards to curtail managerial aggressive tax planning.",
+        "keywords": [
+          "Tax Aggressiveness",
+          "Female Directors",
+          "Financial Expertise"
+        ],
+        "firstPage": 284,
+        "lastPage": 297,
+        "pages": 14,
+        "warnings": [],
+        "reviewed": true
+      },
+      {
+        "driveId": "1FFNcgTwsEHfQYWuXeNUrWuHezUanl1Nr",
+        "slug": "implementation-balanced-score-card-case-study-philips-electronics",
+        "title": "Implementation of Balanced Score Card: A Case Study of Philips Electronics",
+        "authors": [
+          {
+            "name": "Aliyu Shehu Usman",
+            "affiliation": "Department of Accounting, Taraba State University, Jalingo",
+            "email": "usmanaliyu53@gmail.com"
+          },
+          {
+            "name": "Salim Danjifari",
+            "affiliation": "Department of Accountancy, Federal Polytechnic, Bali"
+          }
+        ],
+        "abstract": "Performance measurements in accounting and finance literature are dated from time immemorial. The measurement parameters have changed due to the dynamics of modern-day business organizations and how they are structured. It is imperative to devise robust performance measurement metrics to collectively measure organizational performance. The balanced scorecard was designed to address the shortfall of previous performance measurement techniques. This study examines the implementation of a balanced scorecard in Philip electronics to provide a better understanding of the concept in practical terms. The study recommends the use of these measurement metrics in both public and private settings in Nigeria.",
+        "keywords": [
+          "Balanced score card",
+          "Performance",
+          "Philips electronics"
+        ],
+        "firstPage": 298,
+        "lastPage": 312,
+        "pages": 15,
+        "warnings": [],
+        "reviewed": true
+      },
+      {
+        "driveId": "1aKZmpp6lR9eOpaQyED4hzQhF0aM4PWWD",
+        "slug": "auditors-independence-financial-reporting-quality-deposit-money-banks",
+        "title": "Effect of Auditors’ Independence on Financial Reporting Quality of Listed Deposit Money Banks in Nigeria",
+        "authors": [
+          {
+            "name": "Moses M. Akyara",
+            "affiliation": "M.Sc scholar, Department of Accounting, Taraba State University, Jalingo"
+          },
+          {
+            "name": "El-Maude Jibreel Gambo",
+            "affiliation": "Department of Accounting, Modibbo Adama University, Yola"
+          },
+          {
+            "name": "Kaku Umar",
+            "affiliation": "M.Sc scholar, Department of Accounting, Taraba State University, Jalingo"
+          }
+        ],
+        "abstract": "This paper examines the effect of auditors’ independence on financial reporting quality of listed deposit money banks in Nigeria from 2015-2020. Data for the study were collected from the annual reports and accounts of the ten (10) sampled deposit banks and panel regression analysis was used as a technique for data analysis. The study finds that there is an insignificant negative relationship between audit tenure (AUDTEN), firm size (FSIZE) and financial reporting quality using earning management as a measure. Audit fee (AFEE) and leverage (EBLLA) however exhibits a positive insignificant relationship with earning management (EMGT). The study recommends that regulatory authorities should regulate how much firms pay as audit fees in order to ensure a better earnings management for money deposit money banks in Nigeria, money deposit banks in Nigeria should always strengthen their auditors’ independence according to lay down policies, Security and Exchange Commission should continue to uphold the policy of ensuring that tenure of auditors be more stable. Money deposit banks in Nigeria should continue to maximize opportunities and advantages that align to firms operating in the market for better improvement in operations and increase in earning management, since some firms are able to enjoy larger economic of scales.",
+        "keywords": [
+          "Auditor",
+          "Independence",
+          "Auditors’ independence",
+          "Quality",
+          "Financial report"
+        ],
+        "firstPage": 313,
+        "lastPage": 318,
+        "pages": 9,
+        "warnings": [],
+        "reviewed": true
+      },
+      {
+        "driveId": "1aAK_BjBArxE83UF687Iorx2LVeq4znU5",
+        "slug": "tsuijaf-v1i3-preliminary-pages",
+        "title": "Tsuijaf V1i3 Preliminary Pages",
+        "authors": [],
+        "abstract": "",
+        "keywords": [],
+        "pages": 5,
+        "hold": "Front matter (preliminary pages), not a paper.",
         "warnings": [
+          "authors not found",
+          "9 affiliations for 0 authors; check mapping",
+          "abstract not found",
+          "keywords not found",
           "start page not found"
         ]
       }
